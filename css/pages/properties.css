@@ -1,0 +1,44 @@
+/* Properties */
+
+.browse {
+  display: grid;
+  grid-template-columns: 270px 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.side {
+  position: sticky;
+  top: 24px;
+  background: var(--ivory);
+  border-radius: 16px;
+  padding: 26px;
+  display: grid;
+  gap: 18px;
+}
+
+.side select {
+  display: block;
+  width: 100%;
+  font: inherit;
+  font-weight: 400;
+  border: 1px solid #8f9aa5;
+  border-radius: 10px;
+  padding: 11px 42px 11px 12px;
+  margin-top: 6px;
+  appearance: none;
+  -webkit-appearance: none;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23082747' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 16px center;
+  color: var(--ink);
+}
+
+@media (max-width: 900px) {
+  .browse {
+    grid-template-columns: minmax(0,1fr);
+    gap: 28px;
+  }
+
+  .side {
+    position: static;
+  }
+}

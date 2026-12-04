@@ -1,0 +1,152 @@
+/* Base */
+
+:root {
+  --navy: #082747;
+  --deep: #041a2d;
+  --gold: #d0a044;
+  --gold2: #e5bd6c;
+  --gold-text: #80591a;
+  --ivory: #f6f3ec;
+  --ink: #1b2d3e;
+  --muted: #536373;
+  --line: #dfe4e8;
+  --serif: "Frank Ruhl Libre",Georgia,serif;
+  --sans: Figtree,Arial,sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font: 17px/1.6 var(--sans);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+select {
+  font: inherit;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 500;
+  color: var(--navy);
+  margin: 0;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: clamp(2rem,3.6vw,3rem);
+  line-height: 1.1;
+}
+
+h3 {
+  font-size: 1.4rem;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+.wrap {
+  width: min(1280px,100% - 48px);
+  margin: auto;
+}
+
+.section {
+  padding: 92px 0;
+}
+
+.soft {
+  background: var(--ivory);
+}
+
+.head {
+  display: grid;
+  grid-template-columns: 1fr minmax(0,480px);
+  gap: 32px;
+  align-items: end;
+  margin-bottom: 36px;
+}
+
+.head p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.icon {
+  width: 1.25em;
+  height: 1.25em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+
+:focus-visible {
+  outline: 3px solid var(--gold2);
+  outline-offset: 3px;
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+}
+
+.skip:focus {
+  left: 8px;
+  top: 8px;
+  background: #fff;
+  padding: 10px;
+  z-index: 99;
+}
+
+@media (max-width: 900px) {
+  .section {
+    padding: 64px 0;
+  }
+
+  .head {
+    grid-template-columns: minmax(0,1fr);
+    gap: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+h1 {
+  font-weight: 400;
+  line-height: 1.1;
+  font-size: clamp(2.3rem,4.6vw,4rem);
+}
+
+dd:empty {
+  min-height: 1.6em;
+}

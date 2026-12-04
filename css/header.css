@@ -1,0 +1,238 @@
+/* Header */
+
+header {
+  position: absolute;
+  z-index: 10;
+  inset: 0 0 auto;
+  color: #fff;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  min-height: 104px;
+  width: min(1540px,100% - 48px);
+  margin: auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  flex: none;
+}
+
+.logo .mark {
+  width: 74px;
+}
+
+.logo .word {
+  width: 270px;
+}
+
+.logo small {
+  display: block;
+  font-size: 10.5px;
+  letter-spacing: .075em;
+  text-transform: uppercase;
+  margin-top: 5px;
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.links {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  flex: 1;
+  justify-content: center;
+  border-left: 1px solid #ffffff40;
+  padding-left: 28px;
+}
+
+.links a,
+.links button {
+  color: #fff;
+  text-decoration: none;
+  background: none;
+  border: 0;
+  padding: 8px 0;
+  cursor: pointer;
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.links a:hover,
+.links button:hover,
+.links [aria-current] {
+  color: var(--gold2);
+}
+
+.links [aria-current] {
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 12px;
+}
+
+.drop {
+  position: relative;
+}
+
+.drop div {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: -18px;
+  background: var(--navy);
+  padding: 10px 20px;
+  border-radius: 10px;
+  min-width: 220px;
+  box-shadow: 0 14px 34px #0006;
+}
+
+.drop:hover div,
+.drop.open div {
+  display: block;
+}
+
+.drop .icon {
+  stroke: var(--gold);
+  width: 1em;
+}
+
+.cta {
+  border: 1.5px solid var(--gold);
+  color: var(--gold2);
+  padding: 11px 18px;
+}
+
+.cta:hover {
+  background: var(--gold);
+  color: var(--deep);
+}
+
+.menu {
+  display: none;
+  margin-left: auto;
+  background: none;
+  border: 1px solid #ffffff80;
+  border-radius: 10px;
+  color: #fff;
+  padding: 9px 15px;
+}
+
+@media (max-width: 1420px) {
+  .links {
+    gap: 20px;
+    padding-left: 20px;
+  }
+
+  .nav {
+    gap: 18px;
+  }
+
+  .logo .mark {
+    width: 60px;
+  }
+
+  .logo .word {
+    width: 215px;
+  }
+
+  .logo small {
+    font-size: 8.4px;
+  }
+
+  .links a,
+  .links button,
+  .cta {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 1180px) {
+  .menu {
+    display: block;
+  }
+
+  .cta {
+    display: none;
+  }
+
+  .links {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    background: var(--navy);
+    flex-direction: column;
+    align-items: stretch;
+    padding: 16px 24px;
+    border: 0;
+    gap: 4px;
+  }
+
+  .links.open {
+    display: flex;
+  }
+
+  .drop div {
+    position: static;
+    box-shadow: none;
+    padding: 0 18px;
+  }
+
+  .drop:hover div:not(:focus-within) {
+    display: none;
+  }
+
+  .drop.open div {
+    display: block!important;
+  }
+}
+
+@media (max-width: 640px) {
+  .nav {
+    min-height: 84px;
+  }
+
+  .logo .mark {
+    width: 50px;
+  }
+
+  .logo .word {
+    width: 170px;
+  }
+
+  .logo small {
+    font-size: 6.6px;
+  }
+
+  .nav {
+    gap: 8px;
+    width: calc(100% - 32px);
+  }
+
+  .logo {
+    gap: 8px;
+  }
+
+  .logo .word {
+    width: 150px;
+  }
+
+  .logo small {
+    font-size: 5.9px;
+  }
+
+  .menu {
+    padding: 8px 12px;
+  }
+}

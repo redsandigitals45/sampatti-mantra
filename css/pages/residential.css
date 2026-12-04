@@ -1,0 +1,61 @@
+/* Residential */
+
+.photo-top {
+  background: linear-gradient(0deg,#041a2de6,#041a2d40 60%,#041a2dcc),var(--photo) center/cover;
+  min-height: 640px;
+  display: flex;
+  align-items: flex-end;
+  padding: 140px 0 64px;
+  color: #fff;
+}
+
+.photo-top h1 {
+  color: #fff;
+  max-width: 14ch;
+  margin-bottom: 14px;
+}
+
+.photo-top p {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.alt {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.alt img {
+  border-radius: 18px;
+  width: 100%;
+}
+
+.alt h2 {
+  margin-bottom: 14px;
+}
+
+.alt.flip {
+  grid-template-columns: 1fr 1.3fr;
+}
+
+.alt.flip img {
+  order: 2;
+}
+
+@media (max-width: 900px) {
+  .alt,
+  .alt.flip {
+    grid-template-columns: minmax(0,1fr);
+    gap: 28px;
+  }
+
+  .alt.flip img {
+    order: 0;
+  }
+
+  .photo-top {
+    min-height: 520px;
+  }
+}

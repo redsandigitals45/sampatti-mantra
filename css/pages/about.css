@@ -1,0 +1,104 @@
+/* About */
+
+.about-top {
+  background: var(--deep);
+  display: grid;
+  grid-template-columns: 1fr 46%;
+  min-height: 720px;
+  color: #dbe5ee;
+}
+
+.about-top>div {
+  padding: 180px 56px 72px max(24px,calc((100vw - 1280px)/2));
+  align-self: center;
+}
+
+.about-top h1 {
+  color: #fff;
+  margin-bottom: 24px;
+}
+
+.about-top p {
+  font-size: 1.15rem;
+  margin-bottom: 28px;
+  max-width: 34em;
+}
+
+.about-top>img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 25% center;
+}
+
+.story {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 56px;
+}
+
+.story p {
+  font-size: 1.25rem;
+  line-height: 1.55;
+}
+
+.story .blank {
+  aspect-ratio: 5/1;
+}
+
+.rules {
+  margin: 0;
+}
+
+.rules div {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 20px;
+  border-top: 1px solid #cfd5da;
+  padding: 20px 0;
+}
+
+.rules dt {
+  font: 500 1.3rem var(--serif);
+  color: var(--navy);
+}
+
+.rules dd {
+  margin: 0;
+}
+
+@media (max-width: 1180px) {
+  .about-top>div {
+    padding-left: 24px;
+  }
+}
+
+@media (max-width: 900px) {
+  .about-top,
+  .story {
+    grid-template-columns: minmax(0,1fr);
+    gap: 28px;
+  }
+
+  .about-top>div {
+    padding: 140px 24px 24px;
+  }
+
+  .about-top>img {
+    height: 340px;
+  }
+}
+
+@media (max-width: 640px) {
+  .rules div {
+    grid-template-columns: minmax(0,1fr);
+  }
+
+  .rules div {
+    gap: 4px;
+  }
+}
+
+body:has(.about-top) header {
+  background: var(--deep);
+}

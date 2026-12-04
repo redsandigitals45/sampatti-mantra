@@ -1,0 +1,73 @@
+/* Footer */
+
+footer {
+  background: var(--deep);
+  color: #cbd6e0;
+  padding: 72px 0 30px;
+  font-size: 16px;
+}
+
+.fgrid {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr 1fr 1.4fr;
+  gap: 40px;
+}
+
+.fgrid h3 {
+  font: 600 1rem var(--sans);
+  color: var(--gold2);
+  margin-bottom: 12px;
+}
+
+.fgrid div>a:not(.btn):not(.logo) {
+  display: block;
+  text-decoration: none;
+  padding: 5px 0;
+}
+
+.fgrid div>a:not(.btn):not(.logo):hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.fgrid .logo {
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.fgrid .logo .mark {
+  width: 60px;
+}
+
+.fgrid .logo .word {
+  width: 210px;
+}
+
+.fgrid .logo small {
+  font-size: 8.2px;
+}
+
+.legal {
+  border-top: 1px solid #ffffff2e;
+  margin-top: 42px;
+  padding-top: 24px;
+  font-size: 14px;
+}
+
+.legal nav {
+  display: flex;
+  gap: 22px;
+  margin-bottom: 14px;
+}
+
+@media (max-width: 900px) {
+  .fgrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .fgrid {
+    grid-template-columns: 1fr;
+  }
+}

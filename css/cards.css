@@ -1,0 +1,188 @@
+/* Cards */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 26px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card[hidden] {
+  display: none;
+}
+
+.card>img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+
+.card>div {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  align-items: flex-start;
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.meta {
+  font-size: 14px!important;
+  font-weight: 600;
+  color: var(--gold-text)!important;
+  margin-bottom: 8px;
+}
+
+.card .foot {
+  margin-top: auto;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+
+.card-actions {
+  width: 100%;
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.card-actions .btn {
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 15px;
+  gap: 8px;
+  border-radius: 10px;
+}
+
+.wa-btn {
+  background: #128c4a;
+  color: #fff;
+}
+
+.wa-btn:hover {
+  background: #0e753d;
+}
+
+.pending {
+  background: #fff0d2;
+  color: #6c4808;
+  border-radius: 4px;
+  padding: 1px 8px;
+  font-size: 14px;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.note {
+  margin: 22px 0 0;
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card>img {
+    aspect-ratio: 16/10;
+  }
+}
+
+.people {
+  background: var(--navy);
+  color: #d9e3ec;
+}
+
+.people h2,
+.people .head p {
+  color: #fff;
+}
+
+.member {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.portrait {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 5/4;
+  background: #123d68;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 18px;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+}
+
+.portrait svg {
+  height: 88%;
+  fill: #2b5b8a;
+}
+
+.portrait .pending {
+  position: absolute;
+  left: 14px;
+  top: 14px;
+}
+
+.member h3 {
+  margin-bottom: 8px;
+}
+
+.member p {
+  margin: 0;
+}
+
+.people .note {
+  margin-top: 36px;
+}
+
+.member .line {
+  background: #2b5b8a;
+  width: 60%;
+  margin: 0 0 12px;
+}
+
+.member .line+.line {
+  width: 85%;
+}
+
+.grid.two {
+  grid-template-columns: 1fr 1fr;
+}
+
+.card h3 a {
+  text-decoration: none;
+}
+
+.card h3 a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 640px) {
+  .grid.two {
+    grid-template-columns: minmax(0,1fr);
+  }
+}

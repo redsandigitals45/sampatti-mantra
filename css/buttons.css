@@ -1,0 +1,164 @@
+/* Buttons */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 14px 26px;
+  border-radius: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1.5px solid transparent;
+  cursor: pointer;
+}
+
+.gold {
+  background: var(--gold);
+  color: #0c1c2b;
+}
+
+.gold:hover {
+  background: var(--gold2);
+}
+
+.outline {
+  border-color: #ffffffc9;
+  color: #fff;
+}
+
+.outline:hover {
+  background: #fff;
+  color: var(--navy);
+}
+
+.dark {
+  background: var(--navy);
+  color: #fff;
+}
+
+.dark:hover {
+  background: #123d68;
+}
+
+.link {
+  font-weight: 600;
+  color: var(--navy);
+  text-underline-offset: 4px;
+}
+
+.link:hover {
+  color: var(--gold-text);
+}
+
+.actions {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.wa {
+  position: fixed;
+  right: 40px;
+  bottom: 40px;
+  z-index: 20;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.wa-circle {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #128c4a;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 6px 20px #0005;
+  flex: none;
+  transition: background 0.2s ease, transform 0.25s ease;
+}
+
+.wa .icon {
+  width: 28px;
+  height: 28px;
+}
+
+.wa-tag {
+  margin-left: -10px;
+  margin-bottom: 24px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #fff;
+  color: var(--navy);
+  border: 1.5px solid #128c4a;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  box-shadow: 0 6px 18px rgba(4, 26, 45, 0.18);
+  animation: wa-hover 2.8s ease-in-out infinite;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.wa:hover .wa-circle {
+  background: #0e753d;
+  transform: scale(1.06);
+}
+
+.wa:hover .wa-tag {
+  background: #128c4a;
+  color: #fff;
+}
+
+@keyframes wa-hover {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 26px;
+  transform: translateX(-50%);
+  background: #fff;
+  color: var(--navy);
+  border: 2px solid var(--gold);
+  padding: 12px 20px;
+  border-radius: 10px;
+  z-index: 40;
+  font-weight: 600;
+  max-width: calc(100% - 32px);
+}
+
+.toast:empty {
+  display: none;
+}
+
+@media (max-width: 640px) {
+  .wa {
+    right: 22px;
+    bottom: 28px;
+  }
+
+  .wa-circle {
+    width: 52px;
+    height: 52px;
+  }
+
+  .wa-tag {
+    margin-left: -8px;
+    margin-bottom: 20px;
+    padding: 5px 11px;
+    font-size: 12px;
+  }
+
+  .actions {
+    gap: 12px;
+  }
+
+  .actions .btn {
+    flex: 1 1 100%;
+  }
+}

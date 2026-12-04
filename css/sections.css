@@ -1,0 +1,86 @@
+/* Sections */
+
+.gap {
+  margin-bottom: 30px;
+}
+
+.slim {
+  padding-top: 56px;
+}
+
+.blank {
+  background: #e4e9ee;
+  border-radius: 14px;
+  min-height: 60px;
+}
+
+.blank.tall {
+  aspect-ratio: 3/2;
+  min-height: 0;
+}
+
+.line {
+  display: block;
+  height: 14px;
+  border-radius: 7px;
+  background: #e4e9ee;
+  margin: 14px 0;
+  width: 80%;
+}
+
+.band {
+  background: var(--navy);
+  padding: 164px 0 60px;
+  color: #dbe5ee;
+}
+
+.band h1 {
+  color: #fff;
+  margin-bottom: 14px;
+  max-width: 20ch;
+}
+
+.band p {
+  margin: 0;
+}
+
+.plan-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 26px;
+}
+
+.plan-grid.pair {
+  grid-template-columns: 1fr 1fr;
+}
+
+.plan-grid h3 {
+  margin-top: 14px;
+}
+
+.soft .blank {
+  background: #e3ded2;
+}
+
+.cta-band {
+  background: var(--navy);
+  padding: 56px 0;
+}
+
+.cta-band .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.cta-band h2 {
+  color: #fff;
+}
+
+@media (max-width: 640px) {
+  .plan-grid {
+    grid-template-columns: minmax(0,1fr);
+  }
+}

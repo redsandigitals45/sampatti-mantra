@@ -1,0 +1,73 @@
+/* Insights */
+
+.mag-top {
+  background: var(--gold);
+  padding: 0 0 44px;
+}
+
+.mag-top:before {
+  content: "";
+  display: block;
+  height: 104px;
+  background: var(--navy);
+  margin-bottom: 60px;
+}
+
+.mag-top p {
+  margin: 10px 0 0;
+  color: var(--deep);
+  font-size: 1.15rem;
+}
+
+.mag-top h1 {
+  color: var(--deep);
+}
+
+.mag {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 48px;
+  align-items: center;
+  text-decoration: none;
+  padding: 36px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.mag img {
+  border-radius: 14px;
+  width: 100%;
+}
+
+.mag h2 {
+  margin-bottom: 12px;
+}
+
+.mag:hover h2 {
+  text-decoration: underline;
+}
+
+.mag:nth-child(even) img {
+  order: 2;
+}
+
+.mag:nth-child(even) {
+  grid-template-columns: 1.5fr 1fr;
+}
+
+@media (max-width: 900px) {
+  .mag,
+  .mag:nth-child(even) {
+    grid-template-columns: minmax(0,1fr);
+    gap: 28px;
+  }
+
+  .mag:nth-child(even) img {
+    order: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .mag-top:before {
+    height: 84px;
+  }
+}

@@ -1,0 +1,30 @@
+/* Legal */
+
+.legal-page {
+  padding-bottom: 92px;
+}
+
+.legal-page:before {
+  content: "";
+  display: block;
+  height: 104px;
+  background: var(--navy);
+  margin-bottom: 64px;
+}
+
+.legal-page h1 {
+  margin-bottom: 30px;
+}
+
+.legal-page [aria-current] {
+  font-weight: 700;
+  text-decoration: none;
+  border-left: 3px solid var(--gold);
+  padding-left: 12px;
+}
+
+@media (max-width: 640px) {
+  .legal-page:before {
+    height: 84px;
+  }
+}

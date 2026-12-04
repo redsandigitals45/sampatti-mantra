@@ -1,0 +1,35 @@
+/* Location guides */
+
+.places a {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr auto;
+  gap: 32px;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  padding: 28px 0;
+  text-decoration: none;
+}
+
+.places h2 {
+  font-size: clamp(2rem,5vw,3.8rem);
+}
+
+.places p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.places a:hover h2 {
+  color: var(--gold-text);
+}
+
+@media (max-width: 900px) {
+  .places a {
+    grid-template-columns: 1fr auto;
+  }
+
+  .places p {
+    grid-row: 2;
+    grid-column: 1/-1;
+  }
+}

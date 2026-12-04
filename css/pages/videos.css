@@ -1,0 +1,27 @@
+/* Videos */
+
+.theatre {
+  background: #020e1a;
+  color: #c9d5e0;
+  padding: 140px 0 60px;
+  text-align: center;
+}
+
+.theatre h1 {
+  color: #fff;
+  margin-bottom: 30px;
+}
+
+.theatre .frame {
+  max-width: 1080px;
+  margin: 0 auto 24px;
+  display: block;
+}
+
+.theatre .frame img {
+  aspect-ratio: 16/9;
+}
+
+.clip .blank {
+  aspect-ratio: 16/9;
+}

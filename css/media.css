@@ -1,0 +1,174 @@
+/* Media */
+
+.frame {
+  position: relative;
+  border: 0;
+  padding: 0;
+  width: 100%;
+  border-radius: 18px;
+  overflow: hidden;
+  cursor: pointer;
+  background: var(--navy);
+}
+
+.frame img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+
+.play {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 78px;
+  height: 78px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--navy);
+  display: grid;
+  place-items: center;
+}
+
+.play.yt {
+  width: 76px;
+  height: 54px;
+  border-radius: 0;
+  background: transparent;
+  filter: drop-shadow(0 6px 18px rgba(0, 0, 0, 0.45));
+  transition: transform 0.2s ease;
+}
+
+.play.yt svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.frame:hover .play.yt,
+.frame:focus-visible .play.yt {
+  transform: scale(1.08);
+}
+
+.play .icon,
+.mini .icon {
+  fill: currentColor;
+  stroke: none;
+}
+
+.reels {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+}
+
+.reel {
+  position: relative;
+  aspect-ratio: 3/4.4;
+  border: 0;
+  padding: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  text-align: left;
+  color: #fff;
+  background: var(--navy);
+}
+
+.reel img {
+  width: 100%;
+  height: 100%!important;
+  object-fit: cover;
+}
+
+.reel:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg,#03182bf2,transparent 60%);
+}
+
+.reel span {
+  position: absolute;
+  z-index: 1;
+}
+
+.mini {
+  right: 14px;
+  top: 14px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--navy);
+  display: grid;
+  place-items: center;
+}
+
+.cap {
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  font: 500 1.35rem/1.2 var(--serif);
+}
+
+.center {
+  text-align: center;
+  margin: 32px 0 0;
+}
+
+dialog {
+  border: 0;
+  padding: 0;
+  width: min(960px,94vw);
+  background: #000;
+  border-radius: 12px;
+}
+
+dialog::backdrop {
+  background: #000c;
+}
+
+dialog iframe {
+  width: 100%;
+  aspect-ratio: 16/9;
+  border: 0;
+  display: block;
+}
+
+dialog button {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  z-index: 1;
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 14px;
+}
+
+@media (max-width: 900px) {
+  .reels {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .play.yt {
+    width: 58px;
+    height: 41px;
+  }
+
+  .reels {
+    gap: 12px;
+  }
+
+  .cap {
+    left: 14px;
+    right: 12px;
+    font-size: 1.12rem;
+  }
+}
+
+.reel[href] {
+  display: block;
+}
