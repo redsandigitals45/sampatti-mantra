@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Detailed Land and Plot specifications, authority approvals, verification tags, and legal due-diligence checklist.">
+    <meta name="theme-color" content="#082747">
+    <title>Land &amp; Plot Details | Sampatti Mantra</title>
+    <link rel="icon" href="assets/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@400;500&display=swap">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/buttons.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/media.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/pages/property-details.css">
+    <link rel="stylesheet" href="css/pages/land-plots.css">
+    <link rel="stylesheet" href="css/backgrounds.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Header and menu -->
+    <header>
+      <div class="nav">
+        <a class="logo" href="index.html">
+          <img class="mark" src="assets/logo-mark-light.png" alt="" width="360" height="281">
+          <span><img class="word" src="assets/logo-word-light.png" alt="Sampatti Mantra" width="700" height="68"><small>Real Estate &nbsp;|&nbsp; Mutual Funds &nbsp;|&nbsp; Wealth Advisory</small></span>
+        </a>
+        <button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+        <nav class="links" id="links" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <div class="drop">
+            <button type="button" aria-expanded="false">Properties<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div>
+              <a href="properties.html">All properties</a>
+              <a href="residential.html">Residential Property</a>
+              <a href="commercial.html">Commercial Property</a>
+              <span class="drop-group">Land &amp; Plots</span>
+              <a class="drop-sub" href="explore-land.html">Explore Land</a>
+              <a class="drop-sub" href="explore-plots.html">Explore Plots</a>
+              <a href="location-guides.html">Location guides</a>
+              <a href="videos.html">Project videos</a>
+              <a href="news.html">Market news</a>
+            </div>
+          </div>
+          <a href="index.html#expertise">Wealth Advisory</a>
+          <a href="media-centre.html">Media Centre</a>
+          <a href="insights.html">Insights</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <a class="btn cta" href="contact.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.500h8M8 12.500h5"/></svg>Talk to Our Team</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <div id="lp-detail-root">
+        <section class="detail-top">
+          <div class="wrap">
+            <nav class="crumbs" id="detail-crumb" aria-label="Breadcrumb"></nav>
+            <h1 id="detail-title">Land &amp; Plot Details</h1>
+          </div>
+        </section>
+        <div class="wrap gallery" style="grid-template-columns:1fr">
+          <img id="detail-img" loading="eager" fetchpriority="high" width="1400" height="720" src="" alt="" style="max-height:460px">
+        </div>
+        <section class="section slim">
+          <div class="wrap detail">
+            <div>
+              <h2>Overview</h2>
+              <p id="detail-desc"></p>
+
+              <div class="verify-box">
+                <h2>Verification &amp; Classification Status</h2>
+                <div id="verify-container"></div>
+              </div>
+
+              <h2>Specifications &amp; Statutory Details</h2>
+              <dl class="facts" id="detail-facts"></dl>
+
+              <div class="lp-legal-box">
+                <h3>Buyer Verification Checklist</h3>
+                <p>Verify title and ownership chain, encumbrance status, Khatauni/mutation revenue records, approved land-use classification, conversion permissions (checking Section 143 and current state law where applicable), layout approvals, development authority permissions, environmental/forest restrictions, and legal road easement access.</p>
+                <p style="margin-top:10px"><strong>Disclaimer:</strong> Property information displayed on this website is provided for general informational purposes. Buyers are advised to independently verify ownership, title, land-use classification, statutory approvals, conversion permissions and applicable legal restrictions before entering into any transaction.</p>
+              </div>
+            </div>
+            <aside id="detail-enquiry-box">
+              <h2>Enquire about this listing</h2>
+              <form class="enquiry" data-enquiry="Land & Plot Enquiry">
+                <label>Name<input name="name" autocomplete="name" required></label>
+                <label>Phone<input name="phone" type="tel" autocomplete="tel" minlength="8" required></label>
+                <label class="wide">Message<textarea name="message" rows="3" placeholder="Ask for site visit, revenue record summary, or authority status"></textarea></label>
+                <button class="btn gold">Enquire via WhatsApp</button>
+                <p class="status" role="status"></p>
+              </form>
+            </aside>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+      <div class="wrap">
+        <div class="fgrid">
+          <div>
+            <a class="logo" href="index.html">
+              <img class="mark" src="assets/logo-mark-light.png" alt="" width="360" height="281">
+              <span><img class="word" src="assets/logo-word-light.png" alt="Sampatti Mantra" width="700" height="68"><small>Real Estate &nbsp;|&nbsp; Mutual Funds &nbsp;|&nbsp; Wealth Advisory</small></span>
+            </a>
+            <p>Real estate consultancy and AMFI-registered mutual fund distribution, across Dehradun, Noida, Greater Noida, Gurugram and Delhi.</p>
+            <a class="btn gold" href="contact.html" data-wa-community>Join WhatsApp Community</a>
+          </div>
+          <div>
+            <h3>Explore</h3>
+            <a href="properties.html">All properties</a>
+            <a href="residential.html">Residential Property</a>
+            <a href="commercial.html">Commercial Property</a>
+            <a href="explore-land.html">Explore Land</a>
+            <a href="explore-plots.html">Explore Plots</a>
+            <a href="about.html">About us</a>
+          </div>
+          <div>
+            <h3>Discover</h3>
+            <a href="media-centre.html">Media Centre</a>
+            <a href="news.html">Latest news</a>
+            <a href="videos.html">Social videos</a>
+            <a href="insights.html">Insights</a>
+            <a href="admin-land-plots.html">Inventory CMS</a>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <p>Plot No 41, VNV Workspaces, SIIDCUL IT PARK, Shahastradhara Road, Dehradun – 248013</p>
+            <p>WhatsApp Community: <a href="contact.html" data-wa-community><span>Join Community</span></a></p>
+            <p>Email: <a href="mailto:sampattimantra@gmail.com" data-email><span data-show="email">sampattimantra@gmail.com</span></a></p>
+            <p>Uttarakhand RERA: <span data-show="rera">UKREA12260000600</span></p>
+            <p>UP RERA: <span data-show="reraUp">UPRERAAGT24909</span></p>
+            <p>AMFI ARN: <span data-show="arn">ARN-367700</span></p>
+          </div>
+        </div>
+        <div class="legal">
+          <nav aria-label="Legal">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms</a>
+            <a href="disclaimer.html">Disclaimer</a>
+          </nav>
+          <p>Mutual Fund investments are subject to market risks, read all scheme related documents carefully. Property availability, approvals, prices and project details must be verified before any decision. This website is for general information and does not promise returns or guarantee investment outcomes.</p>
+          <p>© <span id="year">2026</span> Sampatti Mantra. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <a class="wa" href="contact.html" data-wa-community aria-label="Join WhatsApp Community">
+      <span class="wa-circle"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg></span>
+      <span class="wa-tag">Join WhatsApp Community</span>
+    </a>
+    <div class="toast" role="status"></div>
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/land-plot-data.js"></script>
+    <script src="js/land-plot-details.js"></script>
+  </body>
+</html>

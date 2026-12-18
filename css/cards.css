@@ -186,3 +186,139 @@
     grid-template-columns: minmax(0,1fr);
   }
 }
+
+/* Team photo collage */
+
+.collage {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  grid-auto-rows: clamp(170px, 19vw, 245px);
+  gap: 14px;
+  margin: 0;
+}
+
+.collage figure {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #123d68;
+  grid-column: span 2;
+  box-shadow: 0 18px 40px -22px rgba(0, 0, 0, 0.7);
+}
+
+.collage .t-main {
+  grid-column: span 4;
+  grid-row: span 2;
+}
+
+.collage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.collage img[src*="team-portrait"] {
+  object-position: center 10%;
+}
+
+.collage img[src*="team-boardroom"] {
+  object-position: center 30%;
+}
+
+.collage figure:hover img {
+  transform: scale(1.04);
+}
+
+.collage figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 36px 16px 12px;
+  background: linear-gradient(to top, rgba(4, 26, 45, 0.85), rgba(4, 26, 45, 0));
+  color: #fff;
+  font: 500 14px/1.3 var(--sans);
+  letter-spacing: 0.01em;
+}
+
+.collage .t-main figcaption {
+  padding: 60px 24px 20px;
+  font: 500 1.35rem/1.2 var(--serif);
+}
+
+.collage .t-main figcaption small {
+  display: block;
+  margin-top: 4px;
+  font: 500 13px var(--sans);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold2);
+}
+
+.team-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.team-facts li {
+  border-left: 3px solid var(--gold);
+  padding: 4px 0 4px 16px;
+  color: #d9e3ec;
+}
+
+.team-facts b {
+  display: block;
+  color: #fff;
+  font: 500 1.2rem var(--serif);
+}
+
+@media (max-width: 900px) {
+  .collage {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: 180px;
+  }
+
+  .collage figure {
+    grid-column: span 1;
+  }
+
+  .collage .t-main {
+    grid-column: span 2;
+    grid-row: span 1;
+    min-height: 240px;
+  }
+
+  .collage .t-wide {
+    grid-column: span 2;
+  }
+
+  .collage figcaption {
+    padding: 28px 10px 8px;
+    font-size: 12.5px;
+  }
+
+  .collage .t-main figcaption {
+    padding: 40px 14px 12px;
+    font-size: 1.05rem;
+  }
+
+  .collage .t-main figcaption small {
+    display: none;
+  }
+
+  .team-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .collage img {
+    transition: none;
+  }
+}

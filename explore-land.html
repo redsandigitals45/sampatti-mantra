@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore Agricultural, Residential, Commercial, Industrial, Institutional, Green Belt, and restricted Land categories with six structured filters.">
+    <meta name="theme-color" content="#082747">
+    <title>Explore Land | Sampatti Mantra</title>
+    <link rel="icon" href="assets/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@400;500&display=swap">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/buttons.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/media.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/pages/land-plots.css">
+    <link rel="stylesheet" href="css/backgrounds.css">
+  </head>
+  <body data-lp-mode="land">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Header and menu -->
+    <header>
+      <div class="nav">
+        <a class="logo" href="index.html">
+          <img class="mark" src="assets/logo-mark-light.png" alt="" width="360" height="281">
+          <span><img class="word" src="assets/logo-word-light.png" alt="Sampatti Mantra" width="700" height="68"><small>Real Estate &nbsp;|&nbsp; Mutual Funds &nbsp;|&nbsp; Wealth Advisory</small></span>
+        </a>
+        <button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+        <nav class="links" id="links" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <div class="drop">
+            <button type="button" aria-expanded="false">Properties<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div>
+              <a href="properties.html">All properties</a>
+              <a href="residential.html">Residential Property</a>
+              <a href="commercial.html">Commercial Property</a>
+              <span class="drop-group">Land &amp; Plots</span>
+              <a class="drop-sub" href="explore-land.html">Explore Land</a>
+              <a class="drop-sub" href="explore-plots.html">Explore Plots</a>
+              <a href="location-guides.html">Location guides</a>
+              <a href="videos.html">Project videos</a>
+              <a href="news.html">Market news</a>
+            </div>
+          </div>
+          <a href="index.html#expertise">Wealth Advisory</a>
+          <a href="media-centre.html">Media Centre</a>
+          <a href="insights.html">Insights</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <a class="btn cta" href="contact.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.500h8M8 12.500h5"/></svg>Talk to Our Team</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="lp-hero">
+        <div class="wrap">
+          <h1>Explore Land Categories &amp; Verified Classifications</h1>
+          <p>Select from seven distinct land classifications—Agricultural, Residential, Commercial, Industrial, Institutional, Green Belt, or Forest/Government verification—and narrow results across states, sizes, conversion status, and documentation.</p>
+          <div class="lp-switch">
+            <a class="btn gold" href="#land-results">Browse Land Listings</a>
+            <a class="btn outline" href="explore-plots.html">Switch to Explore Plots</a>
+            <a class="btn outline" href="admin-land-plots.html">Manage Inventory</a>
+          </div>
+          <div class="lp-steps">
+            <div class="lp-step"><b>Step 1</b>Choose Land Category</div>
+            <div class="lp-step"><b>Step 2</b>Set State, City, Size &amp; Budget</div>
+            <div class="lp-step"><b>Step 3</b>Check Conversion &amp; Approval</div>
+            <div class="lp-step"><b>Step 4</b>Inspect Details &amp; Enquire</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cat-section">
+        <div class="wrap">
+          <div class="cat-head">
+            <div>
+              <h2>Select a Land Classification</h2>
+              <p>Click any category card below to filter listings and inspect category-specific parameters and legal restrictions.</p>
+            </div>
+          </div>
+          <div class="cat-grid" id="category-cards"></div>
+          <div id="category-banner" hidden></div>
+        </div>
+      </section>
+
+      <section class="section" id="land-results">
+        <div class="wrap">
+          <button class="btn dark lp-filter-toggle" id="open-filters" type="button">Filter Land (6 Essential Filters)</button>
+          <div class="lp-layout">
+            <aside class="lp-sidebar" id="lp-sidebar" aria-label="Land search filters">
+              <div class="lp-sidebar-head">
+                <h2>Land Filters</h2>
+                <button class="lp-close-drawer" id="close-filters" type="button">Done</button>
+              </div>
+              <form class="lp-filter-form" id="lp-filter-form">
+                <div class="lp-filter-group">
+                  <label>1. Land Type
+                    <select name="type">
+                      <option value="">All Land Types</option>
+                      <option value="Agricultural Land">Agricultural Land (Krishi Bhoomi)</option>
+                      <option value="Residential Land">Residential Land (Aawasiya Bhoomi)</option>
+                      <option value="Commercial Land">Commercial Land (Vyavsayik Bhoomi)</option>
+                      <option value="Industrial Land">Industrial Land (Audyogik Bhoomi)</option>
+                      <option value="Institutional Land">Institutional Land</option>
+                      <option value="Green Belt / Open Space">Green Belt / Open Space (Restricted)</option>
+                      <option value="Forest / Government / Gram Sabha">Forest / Government / Gram Sabha (Restricted)</option>
+                    </select>
+                  </label>
+                </div>
+
+                <div class="lp-filter-group">
+                  <label>2. Location Search (Autocomplete)
+                    <input name="locationSearch" list="location-suggestions" placeholder="Search state, city, locality...">
+                  </label>
+                  <datalist id="location-suggestions"></datalist>
+                  <label>State<select name="state"></select></label>
+                  <label>City<select name="city"></select></label>
+                  <label>Locality<select name="locality"></select></label>
+                  <label>Area / Neighbourhood<select name="areaName"></select></label>
+                </div>
+
+                <div class="lp-filter-group">
+                  <label>3. Measurement Unit
+                    <select name="sizeUnit">
+                      <option>Square Feet</option>
+                      <option>Square Yards</option>
+                      <option>Square Metres</option>
+                      <option>Acres</option>
+                      <option>Hectares</option>
+                      <option>Bigha</option>
+                    </select>
+                  </label>
+                  <div class="lp-pair">
+                    <label>Min Area<input name="minArea" type="number" min="0" step="0.01" placeholder="Min"></label>
+                    <label>Max Area<input name="maxArea" type="number" min="0" step="0.01" placeholder="Max"></label>
+                  </div>
+                  <p class="lp-hint">Bigha varies by region; verify local conversion before transaction.</p>
+                </div>
+
+                <div class="lp-filter-group">
+                  <div class="lp-pair">
+                    <label>4. Min Budget (₹)<input name="minBudget" type="number" min="0" step="100000" placeholder="e.g. 5000000"></label>
+                    <label>Max Budget (₹)<input name="maxBudget" type="number" min="0" step="100000" placeholder="e.g. 200000000"></label>
+                  </div>
+                  <p class="lp-hint" id="budget-helper"></p>
+                </div>
+
+                <div class="lp-filter-group">
+                  <label>5. Land Use &amp; Conversion Status
+                    <select name="conversionStatus">
+                      <option value="">All Conversion Statuses</option>
+                      <option>Existing Approved Land Use</option>
+                      <option>Converted Land Use</option>
+                      <option>Conversion Required</option>
+                      <option>Conversion Under Process</option>
+                      <option>Conversion Status Unverified</option>
+                    </select>
+                  </label>
+                  <p class="lp-hint">For applicable agricultural land (such as Section 143 under state revenue law), conversion is neither automatic nor guaranteed.</p>
+                </div>
+
+                <div class="lp-filter-group">
+                  <label>6. Approval &amp; Documentation Status
+                    <select name="approvalStatus">
+                      <option value="">All Documentation Statuses</option>
+                      <option>Approved / Verified Documentation</option>
+                      <option>Relevant Authority Approval Available</option>
+                      <option>Approval Pending</option>
+                      <option>Documentation Under Verification</option>
+                      <option>Documentation Status Unverified</option>
+                    </select>
+                  </label>
+                  <p class="lp-hint">Listings are never labelled "Verified" solely on seller-uploaded files.</p>
+                </div>
+
+                <div class="lp-filter-actions">
+                  <button class="btn gold" type="submit">Apply Filters</button>
+                  <button class="btn outline" style="color:var(--navy);border-color:var(--navy)" type="reset">Clear All Filters</button>
+                </div>
+              </form>
+            </aside>
+
+            <div>
+              <div class="lp-toolbar">
+                <p class="lp-count" id="results-count" role="status"></p>
+                <label class="lp-sort">Sort by
+                  <select id="lp-sort">
+                    <option value="recent">Recently Added</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="area-desc">Largest Land Area</option>
+                  </select>
+                </label>
+              </div>
+
+              <div class="lp-grid" id="results-grid"></div>
+
+              <div class="lp-empty" id="results-empty" hidden>
+                <h3>No land listings match these filters</h3>
+                <p>Try widening your budget, area range, or clearing filters to inspect all seven land categories.</p>
+                <button class="btn dark" id="reset-empty" type="button">Clear All Filters</button>
+              </div>
+
+              <div class="lp-legal-box">
+                <h3>Legal &amp; Property Verification Disclaimer</h3>
+                <p>Property information displayed on this website is provided for general informational purposes. Buyers are advised to independently verify ownership, title, land-use classification, statutory approvals, conversion permissions and applicable legal restrictions before entering into any transaction.</p>
+                <p class="lp-hint" style="margin-top:8px">For Uttarakhand properties, Section 143 and applicable land revenue provisions must be checked against the current law and specific property circumstances. Section 143 is not a universal conversion procedure for every land category.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+      <div class="wrap">
+        <div class="fgrid">
+          <div>
+            <a class="logo" href="index.html">
+              <img class="mark" src="assets/logo-mark-light.png" alt="" width="360" height="281">
+              <span><img class="word" src="assets/logo-word-light.png" alt="Sampatti Mantra" width="700" height="68"><small>Real Estate &nbsp;|&nbsp; Mutual Funds &nbsp;|&nbsp; Wealth Advisory</small></span>
+            </a>
+            <p>Real estate consultancy and AMFI-registered mutual fund distribution, across Dehradun, Noida, Greater Noida, Gurugram and Delhi.</p>
+            <a class="btn gold" href="contact.html" data-wa-community>Join WhatsApp Community</a>
+          </div>
+          <div>
+            <h3>Explore</h3>
+            <a href="properties.html">All properties</a>
+            <a href="residential.html">Residential Property</a>
+            <a href="commercial.html">Commercial Property</a>
+            <a href="explore-land.html">Explore Land</a>
+            <a href="explore-plots.html">Explore Plots</a>
+            <a href="about.html">About us</a>
+          </div>
+          <div>
+            <h3>Discover</h3>
+            <a href="media-centre.html">Media Centre</a>
+            <a href="news.html">Latest news</a>
+            <a href="videos.html">Social videos</a>
+            <a href="insights.html">Insights</a>
+            <a href="admin-land-plots.html">Inventory CMS</a>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <p>Plot No 41, VNV Workspaces, SIIDCUL IT PARK, Shahastradhara Road, Dehradun – 248013</p>
+            <p>WhatsApp Community: <a href="contact.html" data-wa-community><span>Join Community</span></a></p>
+            <p>Email: <a href="mailto:sampattimantra@gmail.com" data-email><span data-show="email">sampattimantra@gmail.com</span></a></p>
+            <p>Uttarakhand RERA: <span data-show="rera">UKREA12260000600</span></p>
+            <p>UP RERA: <span data-show="reraUp">UPRERAAGT24909</span></p>
+            <p>AMFI ARN: <span data-show="arn">ARN-367700</span></p>
+          </div>
+        </div>
+        <div class="legal">
+          <nav aria-label="Legal">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms</a>
+            <a href="disclaimer.html">Disclaimer</a>
+          </nav>
+          <p>Mutual Fund investments are subject to market risks, read all scheme related documents carefully. Property availability, approvals, prices and project details must be verified before any decision. This website is for general information and does not promise returns or guarantee investment outcomes.</p>
+          <p>© <span id="year">2026</span> Sampatti Mantra. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <a class="wa" href="contact.html" data-wa-community aria-label="Join WhatsApp Community">
+      <span class="wa-circle"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg></span>
+      <span class="wa-tag">Join WhatsApp Community</span>
+    </a>
+    <div class="toast" role="status"></div>
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/land-plot-data.js"></script>
+    <script src="js/land-plots.js"></script>
+  </body>
+</html>

@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Search residential and commercial property in Dehradun and Uttarakhand.">
+    <meta name="description" content="Residential and commercial projects across Dehradun, Noida, Greater Noida, Gurugram and Delhi.">
     <meta name="theme-color" content="#082747">
     <title>Properties | Sampatti Mantra</title>
     <link rel="icon" href="assets/favicon.png">
@@ -19,6 +19,7 @@
     <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/footer.css">
     <link rel="stylesheet" href="css/pages/properties.css">
+    <link rel="stylesheet" href="css/backgrounds.css">
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -28,28 +29,32 @@
       <div class="nav">
         <a class="logo" href="index.html">
           <img class="mark" src="assets/logo-mark-light.png" alt="" width="360" height="281">
-          <span><img class="word" src="assets/logo-word-light.png" alt="Sampatti Mantra" width="700" height="68"><small>Real Estate &nbsp;|&nbsp; Mutual Funds</small></span>
+          <span><img class="word" src="assets/logo-word-light.png" alt="Sampatti Mantra" width="700" height="68"><small>Real Estate &nbsp;|&nbsp; Mutual Funds &nbsp;|&nbsp; Wealth Advisory</small></span>
         </a>
         <button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
         <nav class="links" id="links" aria-label="Main">
           <a href="index.html">Home</a>
           <a href="about.html">About Us</a>
           <div class="drop">
-            <button aria-current="true" type="button" aria-expanded="false">Real Estate<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <button type="button" aria-expanded="false">Properties<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
             <div>
               <a href="properties.html">All properties</a>
-              <a href="residential.html">Residential</a>
-              <a href="commercial.html">Commercial</a>
+              <a href="residential.html">Residential Property</a>
+              <a href="commercial.html">Commercial Property</a>
+              <span class="drop-group">Land &amp; Plots</span>
+              <a class="drop-sub" href="explore-land.html">Explore Land</a>
+              <a class="drop-sub" href="explore-plots.html">Explore Plots</a>
               <a href="location-guides.html">Location guides</a>
               <a href="videos.html">Project videos</a>
               <a href="news.html">Market news</a>
             </div>
           </div>
+          <a href="index.html#expertise">Wealth Advisory</a>
           <a href="media-centre.html">Media Centre</a>
           <a href="insights.html">Insights</a>
           <a href="contact.html">Contact</a>
         </nav>
-        <a class="btn cta" href="contact.html" data-phone><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3 9 8 7 10c1 3 4 6 7 7l2-2 5 3c0 2-1 3-3 3C10 20 4 14 3 6c0-2 1-3 3-3"/></svg>Talk to Our Team</a>
+        <a class="btn cta" href="contact.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.500h8M8 12.500h5"/></svg>Talk to Our Team</a>
       </div>
     </header>
 
@@ -57,90 +62,358 @@
     <main id="main">
       <section class="band">
         <div class="wrap">
-          <h1>Properties in Dehradun and Uttarakhand</h1>
-          <p>Choose a category, location or type to narrow the list.</p>
+          <h1>Projects across Dehradun, Noida, Greater Noida, Gurugram &amp; Delhi</h1>
+          <p>28 RERA-registered projects plus Land &amp; Plot categories. Choose a category, location or type to narrow the list.</p>
+          <div class="actions" style="margin-top:24px">
+            <a class="btn gold" href="explore-land.html">Explore Land (7 Categories)</a>
+            <a class="btn outline" href="explore-plots.html">Explore Plots (5 Categories)</a>
+          </div>
         </div>
       </section>
       <section class="section">
         <div class="wrap browse">
           <form class="side" id="browse">
             <label>Category<select name="kind"><option value="">All</option><option>Residential</option><option>Commercial</option></select></label>
-            <label>Location<select name="area"><option value="">All locations</option><option>Dehradun</option><option>Mussoorie</option><option>Rishikesh</option><option>Haridwar</option><option>Haldwani</option><option>Other Uttarakhand</option></select></label>
-            <label>Property type<select name="ptype"><option value="">All types</option><option>Villa / Independent House</option><option>Apartment</option><option>Residential Plot</option><option>Office Space</option><option>Retail / Shop</option><option>Commercial Plot</option></select></label>
+            <label>Location<select name="area"><option value="">All locations</option><option>Dehradun</option><option>Noida</option><option>Greater Noida</option><option>Gurugram</option><option>Delhi</option></select></label>
+            <label>Property type<select name="ptype"><option value="">All types</option><option>Apartment</option><option>Branded Residence</option><option>Office Space</option><option>Retail / Shop</option><option>Mixed Use</option></select></label>
             <button class="btn dark" type="reset">Clear filters</button>
           </form>
           <div>
             <p id="count" role="status"></p>
             <div class="grid two">
-              <article class="card" data-category="Residential" data-type="Villa / Independent House" data-area="Dehradun">
-                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&h=675&q=80" alt="White contemporary villa with a pool">
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Greater Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/eldeco-7-peaks-1.webp" alt="Eldeco 7 Peaks Residences, developer render">
                 <div>
-                  <p class="meta">Residential | Dehradun, Uttarakhand</p>
-                  <h3><a href="property-villas.html">Contemporary Homes and Villas</a></h3>
-                  <p>Independent living with private outdoor space.</p>
+                  <p class="meta">Residential | Sector Omicron 1A, Greater Noida</p>
+                  <h3><a href="project-eldeco-7-peaks.html">Eldeco 7 Peaks Residences</a></h3>
+                  <p>Seven residential towers with 3 and 4 BHK homes set around wide landscaped greens.</p>
                   <div class="foot">
                     <b>Price on enquiry</b>
-                    <a class="link" href="property-villas.html" aria-label="View details of Contemporary Homes and Villas">View details</a>
+                    <a class="link" href="project-eldeco-7-peaks.html" aria-label="View details of Eldeco 7 Peaks Residences">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Greater Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/gaur-the-islands-1.webp" alt="Gaurs The Islands, developer render">
+                <div>
+                  <p class="meta">Residential | Jaypee Greens, near Pari Chowk, Greater Noida</p>
+                  <h3><a href="project-gaur-the-islands.html">Gaurs The Islands</a></h3>
+                  <p>Golf-view 4 and 5 BHK residences inside Jaypee Greens.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-gaur-the-islands.html" aria-label="View details of Gaurs The Islands">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Greater Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/gaur-trecento-1.webp" alt="Gaurs Trecento Residences, developer render">
+                <div>
+                  <p class="meta">Residential | Jaypee Greens, Greater Noida</p>
+                  <h3><a href="project-gaur-trecento.html">Gaurs Trecento Residences</a></h3>
+                  <p>A limited collection of about 60 large 4 BHK homes facing the golf course.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-gaur-trecento.html" aria-label="View details of Gaurs Trecento Residences">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Greater Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/gaur-legacy-1.webp" alt="Legacy by Gaurs, developer render">
+                <div>
+                  <p class="meta">Residential | Jaypee Greens, Greater Noida</p>
+                  <h3><a href="project-gaur-legacy.html">Legacy by Gaurs</a></h3>
+                  <p>Golf-view 4 BHK condominiums at Jaypee Greens.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-gaur-legacy.html" aria-label="View details of Legacy by Gaurs">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/m3m-the-cullinan-1.webp" alt="M3M The Cullinan, developer render">
+                <div>
+                  <p class="meta">Residential | Sector 94, Noida</p>
+                  <h3><a href="project-m3m-the-cullinan.html">M3M The Cullinan</a></h3>
+                  <p>Luxury 3, 4 and 5 BHK homes in Sector 94, beside the Noida Expressway.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-m3m-the-cullinan.html" aria-label="View details of M3M The Cullinan">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Branded Residence" data-area="Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/m3m-jacob-and-co-1.webp" alt="M3M Jacob &amp; Co Residences, developer render">
+                <div>
+                  <p class="meta">Residential | Sector 97, Noida</p>
+                  <h3><a href="project-m3m-jacob-and-co.html">M3M Jacob &amp; Co Residences</a></h3>
+                  <p>Branded residences and penthouses designed with Jacob &amp; Co.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-m3m-jacob-and-co.html" aria-label="View details of M3M Jacob &amp; Co Residences">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Branded Residence" data-area="Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/smartworld-elie-saab-1.webp" alt="Smartworld Residences by Elie Saab, developer render">
+                <div>
+                  <p class="meta">Residential | Sector 98, Noida</p>
+                  <h3><a href="project-smartworld-elie-saab.html">Smartworld Residences by Elie Saab</a></h3>
+                  <p>Designer residences styled with fashion house Elie Saab.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-smartworld-elie-saab.html" aria-label="View details of Smartworld Residences by Elie Saab">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/max-estate-105-1.webp" alt="Max Estates Estate 105, developer render">
+                <div>
+                  <p class="meta">Residential | Sector 105, Noida</p>
+                  <h3><a href="project-max-estate-105.html">Max Estates Estate 105</a></h3>
+                  <p>Large 4 BHK homes, duplexes, townhouses and sky villas in Sector 105.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-max-estate-105.html" aria-label="View details of Max Estates Estate 105">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/prateek-the-deco-veridian-1.webp" alt="Prateek The Deco Veridian, developer render">
+                <div>
+                  <p class="meta">Residential | Sector 150, Noida</p>
+                  <h3><a href="project-prateek-the-deco-veridian.html">Prateek The Deco Veridian</a></h3>
+                  <p>Art Deco inspired 3 and 4 BHK homes in green Sector 150.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-prateek-the-deco-veridian.html" aria-label="View details of Prateek The Deco Veridian">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/ace-arte-1.webp" alt="ACE Arte, developer render">
+                <div>
+                  <p class="meta">Residential | Sector 150, Noida</p>
+                  <h3><a href="project-ace-arte.html">ACE Arte</a></h3>
+                  <p>Neo-classical 3 and 4 BHK residences in Sector 150.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-ace-arte.html" aria-label="View details of ACE Arte">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Branded Residence" data-area="Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/trump-towers-noida-1.webp" alt="Trump Towers Noida, developer render">
+                <div>
+                  <p class="meta">Residential | Sector 94, Noida</p>
+                  <h3><a href="project-trump-towers-noida.html">Trump Towers Noida</a></h3>
+                  <p>Trump-branded 4 and 5 BHK residences in Sector 94.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-trump-towers-noida.html" aria-label="View details of Trump Towers Noida">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Greater Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/crc-maesta-1.webp" alt="CRC Maesta, developer render">
+                <div>
+                  <p class="meta">Residential | Sector 1, Greater Noida West</p>
+                  <h3><a href="project-crc-maesta.html">CRC Maesta</a></h3>
+                  <p>Premium 3, 3.5 and 4 BHK homes in Greater Noida West.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-crc-maesta.html" aria-label="View details of CRC Maesta">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Greater Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/sobha-rivana-1.webp" alt="SOBHA Rivana, developer render">
+                <div>
+                  <p class="meta">Residential | Sector 1, Greater Noida West</p>
+                  <h3><a href="project-sobha-rivana.html">SOBHA Rivana</a></h3>
+                  <p>SOBHA's residential towers with lap and leisure pools in Greater Noida West.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-sobha-rivana.html" aria-label="View details of SOBHA Rivana">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Commercial" data-type="Mixed Use" data-area="Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/m3m-the-line-1.webp" alt="M3M The Line, developer render">
+                <div>
+                  <p class="meta">Commercial | Sector 72, Noida</p>
+                  <h3><a href="project-m3m-the-line.html">M3M The Line</a></h3>
+                  <p>High-street retail with studio apartments in Sector 72.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-m3m-the-line.html" aria-label="View details of M3M The Line">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Commercial" data-type="Retail / Shop" data-area="Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/smartworld-elie-saab-commercial-1.webp" alt="Smartworld Le Courtyard (Elie Saab), developer render">
+                <div>
+                  <p class="meta">Commercial | Sector 98, Noida</p>
+                  <h3><a href="project-smartworld-elie-saab-commercial.html">Smartworld Le Courtyard (Elie Saab)</a></h3>
+                  <p>High-street retail beside Smartworld Residences by Elie Saab.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-smartworld-elie-saab-commercial.html" aria-label="View details of Smartworld Le Courtyard (Elie Saab)">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Commercial" data-type="Office Space" data-area="Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/fairfox-eon-1.webp" alt="Fairfox EON (Eye of Noida), developer render">
+                <div>
+                  <p class="meta">Commercial | Sector 140A, Noida Expressway</p>
+                  <h3><a href="project-fairfox-eon.html">Fairfox EON (Eye of Noida)</a></h3>
+                  <p>IT office space and retail on the Noida Expressway.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-fairfox-eon.html" aria-label="View details of Fairfox EON (Eye of Noida)">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Greater Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/ace-terra-1.webp" alt="ACE Terra, developer render">
+                <div>
+                  <p class="meta">Residential | Sector 22D, Greater Noida</p>
+                  <h3><a href="project-ace-terra.html">ACE Terra</a></h3>
+                  <p>3 and 4 BHK homes with resort-style pools in Sector 22D.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-ace-terra.html" aria-label="View details of ACE Terra">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Greater Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/eldeco-echoes-of-eden-1.webp" alt="Eldeco Echoes of Eden, developer render">
+                <div>
+                  <p class="meta">Residential | Sector 22D, Greater Noida</p>
+                  <h3><a href="project-eldeco-echoes-of-eden.html">Eldeco Echoes of Eden</a></h3>
+                  <p>2, 3 and 4 BHK homes along the Yamuna Expressway.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-eldeco-echoes-of-eden.html" aria-label="View details of Eldeco Echoes of Eden">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Greater Noida">
+                <img loading="lazy" width="900" height="675" src="assets/projects/gaur-chrysalis-1.webp" alt="Gaurs Chrysalis, developer render">
+                <div>
+                  <p class="meta">Residential | Sector 22D, Greater Noida</p>
+                  <h3><a href="project-gaur-chrysalis.html">Gaurs Chrysalis</a></h3>
+                  <p>High-rise 3 and 4 BHK homes with a glass sky clubhouse.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-gaur-chrysalis.html" aria-label="View details of Gaurs Chrysalis">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Gurugram">
+                <img loading="lazy" width="900" height="675" src="assets/projects/max-estate-360-1.webp" alt="Max Estates Estate 360, developer render">
+                <div>
+                  <p class="meta">Residential | Sector 36A, Gurugram</p>
+                  <h3><a href="project-max-estate-360.html">Max Estates Estate 360</a></h3>
+                  <p>Low-density 3 and 4 BHK homes surrounded by green landscapes.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-max-estate-360.html" aria-label="View details of Max Estates Estate 360">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Gurugram">
+                <img loading="lazy" width="900" height="675" src="assets/projects/max-estate-361-1.webp" alt="Max Estates Estate 361, developer render">
+                <div>
+                  <p class="meta">Residential | Sector 36A, Gurugram</p>
+                  <h3><a href="project-max-estate-361.html">Max Estates Estate 361</a></h3>
+                  <p>The next phase of Max Estates in Sector 36A.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-max-estate-361.html" aria-label="View details of Max Estates Estate 361">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Gurugram">
+                <img loading="lazy" width="900" height="675" src="assets/projects/m3m-golf-hills-1.webp" alt="M3M Golf Hills, developer render">
+                <div>
+                  <p class="meta">Residential | Sector 79, Gurugram</p>
+                  <h3><a href="project-m3m-golf-hills.html">M3M Golf Hills</a></h3>
+                  <p>Golf-themed residences in Sector 79, near the Aravallis.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-m3m-golf-hills.html" aria-label="View details of M3M Golf Hills">View details</a>
                   </div>
                 </div>
               </article>
               <article class="card" data-category="Residential" data-type="Apartment" data-area="Dehradun">
-                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1764996915324-91919cee14d3?auto=format&fit=crop&w=900&h=675&q=80" alt="Apartment building with balconies and trees">
+                <img loading="lazy" width="900" height="675" src="assets/projects/excentia-tatva-1.webp" alt="Excentia Tatva, developer render">
                 <div>
-                  <p class="meta">Residential | Dehradun, Uttarakhand</p>
-                  <h3><a href="property-apartments.html">Modern Apartment Living</a></h3>
-                  <p>Homes with shared amenities and managed upkeep.</p>
+                  <p class="meta">Residential | Rajpur Road, Dehradun</p>
+                  <h3><a href="project-excentia-tatva.html">Excentia Tatva</a></h3>
+                  <p>IGBC Gold pre-certified 3 and 4 BHK homes with mountain views.</p>
                   <div class="foot">
                     <b>Price on enquiry</b>
-                    <a class="link" href="property-apartments.html" aria-label="View details of Modern Apartment Living">View details</a>
+                    <a class="link" href="project-excentia-tatva.html" aria-label="View details of Excentia Tatva">View details</a>
                   </div>
                 </div>
               </article>
-              <article class="card" data-category="Residential" data-type="Residential Plot" data-area="Dehradun">
-                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1625814342685-69637e4a8f0c?auto=format&fit=crop&w=900&h=675&q=80" alt="Hillside settlement in Uttarakhand">
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Dehradun">
+                <img loading="lazy" width="900" height="675" src="assets/projects/pacific-eiffel-homes-1.webp" alt="Pacific Eiffel Homes, developer render">
                 <div>
-                  <p class="meta">Residential | Dehradun, Uttarakhand</p>
-                  <h3><a href="property-plots.html">Residential Plots</a></h3>
-                  <p>Land for building to your own plan and timeline.</p>
+                  <p class="meta">Residential | Marotha, Sahastradhara Road, Dehradun</p>
+                  <h3><a href="project-pacific-eiffel-homes.html">Pacific Eiffel Homes</a></h3>
+                  <p>A boutique community of 62 homes off Sahastradhara Road.</p>
                   <div class="foot">
                     <b>Price on enquiry</b>
-                    <a class="link" href="property-plots.html" aria-label="View details of Residential Plots">View details</a>
+                    <a class="link" href="project-pacific-eiffel-homes.html" aria-label="View details of Pacific Eiffel Homes">View details</a>
                   </div>
                 </div>
               </article>
-              <article class="card" data-category="Commercial" data-type="Office Space" data-area="Dehradun">
-                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&h=675&q=80" alt="Open office with a meeting table">
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Dehradun">
+                <img loading="lazy" width="900" height="675" src="assets/projects/windlass-river-valley-1.webp" alt="Windlass River Valley, developer render">
                 <div>
-                  <p class="meta">Commercial | Dehradun, Uttarakhand</p>
-                  <h3><a href="property-offices.html">Office Spaces</a></h3>
-                  <p>Workspaces for growing and established teams.</p>
+                  <p class="meta">Residential | Harrawala, Haridwar Road, Dehradun</p>
+                  <h3><a href="project-windlass-river-valley.html">Windlass River Valley</a></h3>
+                  <p>A large township on Haridwar Road, delivered in phases.</p>
                   <div class="foot">
                     <b>Price on enquiry</b>
-                    <a class="link" href="property-offices.html" aria-label="View details of Office Spaces">View details</a>
+                    <a class="link" href="project-windlass-river-valley.html" aria-label="View details of Windlass River Valley">View details</a>
                   </div>
                 </div>
               </article>
-              <article class="card" data-category="Commercial" data-type="Retail / Shop" data-area="Dehradun">
-                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1779976955613-b74623824d1c?auto=format&fit=crop&w=900&h=675&q=80" alt="Modern brick and glass building">
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Dehradun">
+                <img loading="lazy" width="900" height="675" src="assets/projects/mist-at-mayfair-highlands-1.webp" alt="Mist at Mayfair Highlands, developer render">
                 <div>
-                  <p class="meta">Commercial | Dehradun, Uttarakhand</p>
-                  <h3><a href="property-retail.html">Retail and Shops</a></h3>
-                  <p>Street-facing and in-complex retail units.</p>
+                  <p class="meta">Residential | Mussoorie Road, near DIT University, Dehradun</p>
+                  <h3><a href="project-mist-at-mayfair-highlands.html">Mist at Mayfair Highlands</a></h3>
+                  <p>2, 3 and 4 BHK homes on Mussoorie Road with valley views.</p>
                   <div class="foot">
                     <b>Price on enquiry</b>
-                    <a class="link" href="property-retail.html" aria-label="View details of Retail and Shops">View details</a>
+                    <a class="link" href="project-mist-at-mayfair-highlands.html" aria-label="View details of Mist at Mayfair Highlands">View details</a>
                   </div>
                 </div>
               </article>
-              <article class="card" data-category="Commercial" data-type="Commercial Plot" data-area="Dehradun">
-                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&h=675&q=80" alt="Office towers seen from below">
+              <article class="card" data-category="Residential" data-type="Apartment" data-area="Dehradun">
+                <img loading="lazy" width="900" height="675" src="assets/projects/sikka-kimaya-greens-1.webp" alt="Sikka Kimaya Greens, developer render">
                 <div>
-                  <p class="meta">Commercial | Dehradun, Uttarakhand</p>
-                  <h3><a href="property-commercial-plots.html">Commercial Plots</a></h3>
-                  <p>Land for offices, showrooms and mixed use.</p>
+                  <p class="meta">Residential | Sahastradhara Road, near IT Park, Dehradun</p>
+                  <h3><a href="project-sikka-kimaya-greens.html">Sikka Kimaya Greens</a></h3>
+                  <p>2, 3 and 4 BHK homes near the IT Park on Sahastradhara Road.</p>
                   <div class="foot">
                     <b>Price on enquiry</b>
-                    <a class="link" href="property-commercial-plots.html" aria-label="View details of Commercial Plots">View details</a>
+                    <a class="link" href="project-sikka-kimaya-greens.html" aria-label="View details of Sikka Kimaya Greens">View details</a>
+                  </div>
+                </div>
+              </article>
+              <article class="card" data-category="Commercial" data-type="Mixed Use" data-area="Dehradun">
+                <img loading="lazy" width="900" height="675" src="assets/projects/doon-anandam-1.webp" alt="Doon Anandam, developer render">
+                <div>
+                  <p class="meta">Commercial | IT Park (SIIDCUL), Sahastradhara Road, Dehradun</p>
+                  <h3><a href="project-doon-anandam.html">Doon Anandam</a></h3>
+                  <p>Serviced apartments with retail at the Dehradun IT Park.</p>
+                  <div class="foot">
+                    <b>Price on enquiry</b>
+                    <a class="link" href="project-doon-anandam.html" aria-label="View details of Doon Anandam">View details</a>
                   </div>
                 </div>
               </article>
@@ -158,18 +431,19 @@
           <div>
             <a class="logo" href="index.html">
               <img class="mark" src="assets/logo-mark-light.png" alt="" width="360" height="281">
-              <span><img class="word" src="assets/logo-word-light.png" alt="Sampatti Mantra" width="700" height="68"><small>Real Estate &nbsp;|&nbsp; Mutual Funds</small></span>
+              <span><img class="word" src="assets/logo-word-light.png" alt="Sampatti Mantra" width="700" height="68"><small>Real Estate &nbsp;|&nbsp; Mutual Funds &nbsp;|&nbsp; Wealth Advisory</small></span>
             </a>
-            <p>Real estate consultancy and AMFI-registered mutual fund distribution, with a focus on Dehradun and Uttarakhand.</p>
-            <a class="btn gold" href="contact.html" data-wa="I would like to make an enquiry.">Enquire on WhatsApp</a>
+            <p>Real estate consultancy and AMFI-registered mutual fund distribution, across Dehradun, Noida, Greater Noida, Gurugram and Delhi.</p>
+            <a class="btn gold" href="contact.html" data-wa-community>Join WhatsApp Community</a>
           </div>
           <div>
             <h3>Explore</h3>
             <a href="properties.html">All properties</a>
-            <a href="residential.html">Residential</a>
-            <a href="commercial.html">Commercial</a>
+            <a href="residential.html">Residential Property</a>
+            <a href="commercial.html">Commercial Property</a>
+            <a href="explore-land.html">Explore Land</a>
+            <a href="explore-plots.html">Explore Plots</a>
             <a href="about.html">About us</a>
-            <a href="videos.html">Latest video</a>
           </div>
           <div>
             <h3>Discover</h3>
@@ -181,11 +455,11 @@
           <div>
             <h3>Contact</h3>
             <p>Plot No 41, VNV Workspaces, SIIDCUL IT PARK, Shahastradhara Road, Dehradun – 248013</p>
-            <p>Phone: <a href="tel:+919811913512" data-phone><span data-show="phone">+91 98119 13512</span></a></p>
-            <p>WhatsApp: <a href="https://wa.me/919811913512" data-wa="I would like to make an enquiry." target="_blank" rel="noopener"><span data-show="whatsapp">+91 98119 13512</span></a></p>
-            <p>Email: <a href="mailto:sampattimantra.vishal@gmail.com" data-email><span data-show="email">sampattimantra.vishal@gmail.com</span></a></p>
-            <p>Uttarakhand RERA: <span data-show="rera"></span></p>
-            <p>AMFI ARN: <span data-show="arn"></span></p>
+            <p>WhatsApp Community: <a href="contact.html" data-wa-community><span>Join Community</span></a></p>
+            <p>Email: <a href="mailto:sampattimantra@gmail.com" data-email><span data-show="email">sampattimantra@gmail.com</span></a></p>
+            <p>Uttarakhand RERA: <span data-show="rera">UKREA12260000600</span></p>
+            <p>UP RERA: <span data-show="reraUp">UPRERAAGT24909</span></p>
+            <p>AMFI ARN: <span data-show="arn">ARN-367700</span></p>
           </div>
         </div>
         <div class="legal">
@@ -199,9 +473,9 @@
         </div>
       </div>
     </footer>
-    <a class="wa" href="https://wa.me/919811913512" data-wa="I would like to make an enquiry." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <a class="wa" href="contact.html" data-wa-community aria-label="Join WhatsApp Community">
       <span class="wa-circle"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg></span>
-      <span class="wa-tag">Contact us for smart choice</span>
+      <span class="wa-tag">Join WhatsApp Community</span>
     </a>
     <div class="toast" role="status"></div>
     <dialog>

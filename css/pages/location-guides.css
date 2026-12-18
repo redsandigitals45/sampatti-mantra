@@ -23,6 +23,13 @@
   color: var(--gold-text);
 }
 
+.place-projects {
+  display: block;
+  margin-top: 8px;
+  font-size: .9rem;
+  color: var(--navy);
+}
+
 @media (max-width: 900px) {
   .places a {
     grid-template-columns: 1fr auto;

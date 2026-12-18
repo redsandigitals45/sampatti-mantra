@@ -1,0 +1,82 @@
+/* Premium section backgrounds
+   Layered gradients in the brand palette (navy, gold, ivory).
+   Loaded last on every page, so it sits on top of the flat colours in the other stylesheets. */
+
+:root {
+  --skyline: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 180' preserveAspectRatio='none'%3E%3Cpath fill='%23d0a044' fill-opacity='0.07' d='M0 180V110H70V180ZM70 180V75H117V180ZM117 180V100L158 78L199 100V180ZM199 180V40H216V14H224V40H241V180ZM241 180V85H334V180ZM334 180V60H392V180ZM392 180V120L444 98L497 120V180ZM497 180V30H548V180ZM548 180V70H625V180ZM625 180V10H639V-16H646V10H660V180ZM660 180V90H758V180ZM758 180V52H823V180ZM823 180V108L868 86L912 108V180ZM912 180V62H959V180ZM959 180V34H1034V180ZM1034 180V96H1139V180ZM1139 180V80L1167 58L1195 80V180ZM1195 180V20H1213V-6H1221V20H1239V180ZM1239 180V84H1321V180ZM1321 180V114H1389V180ZM1389 180V56H1443V180Z'/%3E%3C/svg%3E");
+  --linen-navy: repeating-linear-gradient(135deg, rgba(8, 39, 71, 0.022) 0 1px, transparent 1px 26px);
+  --linen-gold: repeating-linear-gradient(135deg, rgba(128, 89, 26, 0.03) 0 1px, transparent 1px 26px);
+}
+
+/* Light sections: white to cool pearl, with a warm gold glow and a fine linen texture */
+.section:not(.soft):not(.people):not(.media-social),
+.legal-page,
+.contact {
+  background:
+    radial-gradient(45% 60% at 100% 0%, rgba(229, 189, 108, 0.16), transparent 70%),
+    radial-gradient(40% 55% at 0% 100%, rgba(8, 39, 71, 0.06), transparent 70%),
+    var(--linen-navy),
+    linear-gradient(180deg, #ffffff 0%, #f6f8fb 100%);
+}
+
+/* Ivory sections: champagne to warm sand */
+.soft,
+.paper,
+.cat-section {
+  background:
+    radial-gradient(50% 70% at 0% 0%, rgba(208, 160, 68, 0.18), transparent 70%),
+    radial-gradient(45% 60% at 100% 100%, rgba(8, 39, 71, 0.07), transparent 70%),
+    var(--linen-gold),
+    linear-gradient(170deg, #fbf8f1 0%, #f2ebdc 100%);
+}
+
+/* Dark bands: deep navy with a gold light leak and a faint city skyline */
+.people,
+.band,
+.media-social,
+.cta-band,
+.about-top,
+.mosaic-top,
+.detail-top,
+footer {
+  background:
+    var(--skyline) center bottom / 1440px 180px repeat-x,
+    radial-gradient(55% 75% at 10% 0%, rgba(208, 160, 68, 0.17), transparent 65%),
+    radial-gradient(50% 70% at 95% 100%, rgba(41, 82, 122, 0.55), transparent 70%),
+    linear-gradient(160deg, #0d3460 0%, #082747 45%, #041a2d 100%);
+}
+
+.cta-band {
+  background-size: 1440px 90px, auto, auto, auto;
+  border-top: 1px solid rgba(229, 189, 108, 0.22);
+}
+
+footer {
+  background:
+    var(--skyline) center bottom / 1440px 140px repeat-x,
+    radial-gradient(50% 60% at 85% 0%, rgba(208, 160, 68, 0.12), transparent 65%),
+    linear-gradient(180deg, #06223d 0%, #041a2d 55%, #020f1c 100%);
+  border-top: 1px solid rgba(229, 189, 108, 0.25);
+}
+
+/* Thin gold hairline where a dark band meets a light one */
+.people,
+.band,
+.media-social {
+  box-shadow: inset 0 1px 0 rgba(229, 189, 108, 0.22), inset 0 -1px 0 rgba(229, 189, 108, 0.18);
+}
+
+/* Gold header band (Insights): brushed gold */
+.mag-top {
+  background:
+    radial-gradient(60% 90% at 15% 0%, rgba(255, 244, 214, 0.55), transparent 60%),
+    linear-gradient(135deg, #e8c47a 0%, #d0a044 50%, #b7852e 100%);
+}
+
+/* Land & plots hero: same navy treatment with the skyline */
+.lp-hero {
+  background:
+    var(--skyline) center bottom / 1440px 180px repeat-x,
+    radial-gradient(55% 75% at 10% 0%, rgba(208, 160, 68, 0.17), transparent 65%),
+    linear-gradient(135deg, #041a2d 0%, #0d355d 100%);
+}

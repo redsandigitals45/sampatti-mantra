@@ -8,6 +8,7 @@
 
 .contact-info {
   background: linear-gradient(#041a2de0,#041a2db8),url(../../assets/hero-dehradun.jpg) 80% center/cover;
+  background: linear-gradient(#041a2de0,#041a2db8),image-set(url(../../assets/hero-dehradun-1920.webp) 1x, url(../../assets/hero-dehradun.webp) 2x) 80% center/cover;
   color: #fff;
   padding: 180px 56px 72px max(24px,calc((100vw - 1280px)/2));
 }

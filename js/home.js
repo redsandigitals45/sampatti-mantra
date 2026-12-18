@@ -1,3 +1,27 @@
+// Opening logo reveal (about 4.3s, then the splash parts like doors)
+const introSplash = $('#intro-splash');
+if (introSplash) {
+  const skipBtn = introSplash.querySelector('.intro-skip');
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let closed = false;
+  let closeTimer;
+
+  function closeIntro() {
+    if (closed) return;
+    closed = true;
+    clearTimeout(closeTimer);
+    introSplash.classList.add('is-hiding');
+    setTimeout(() => introSplash.remove(), 1300);
+  }
+
+  if (reducedMotion) {
+    closeIntro();
+  } else {
+    closeTimer = setTimeout(closeIntro, 4300);
+    if (skipBtn) skipBtn.onclick = closeIntro;
+  }
+}
+
 // Homepage search box and property filter
 const searchForm = $('.search');
 let category = 'Residential';
@@ -16,20 +40,120 @@ $$('.tab').forEach((tab, index, tabs) => {
 
 searchForm.onsubmit = event => {
   event.preventDefault();
+  const chosenType = searchForm.ptype.value;
+  if (category === 'Land & Plots') {
+    const isPlot = chosenType.includes('Plot');
+    const target = isPlot ? 'explore-plots.html' : 'explore-land.html';
+    const mappedType = chosenType.startsWith('Explore All') ? '' : chosenType;
+    location.href = target + '?' + new URLSearchParams({
+      type: mappedType,
+      area: searchForm.area.value,
+    });
+    return;
+  }
   location.href = 'properties.html?' + new URLSearchParams({
     kind: category,
     area: searchForm.area.value,
-    ptype: searchForm.ptype.value,
+    ptype: chosenType,
   });
 };
+
+const propCards = $$('#properties .grid [data-category]');
+const propsDecks = $('#props-decks');
+
+function createDeck(cardsList, direction) {
+  const viewport = document.createElement('div');
+  viewport.className = 'deck-viewport';
+  viewport.dataset.deck = direction;
+
+  const track = document.createElement('div');
+  track.className = 'deck-track';
+
+  // Repeat until each half has at least 3 cards so the -50% loop has zero gap
+  const half = [];
+  while (half.length < 3) {
+    cardsList.forEach(card => half.push(card));
+  }
+
+  [false, true].forEach(isDuplicate => {
+    half.forEach(sourceCard => {
+      const clone = sourceCard.cloneNode(true);
+      clone.hidden = false;
+      const img = clone.querySelector('img');
+      if (img) img.loading = 'eager';
+      if (isDuplicate) {
+        clone.setAttribute('aria-hidden', 'true');
+        clone.querySelectorAll('a, button').forEach(el => { el.tabIndex = -1; });
+      }
+      track.appendChild(clone);
+    });
+  });
+
+  viewport.appendChild(track);
+  return viewport;
+}
+
+function renderPropsDecks(choice) {
+  if (!propsDecks || !propCards.length) return;
+  const visible = propCards.filter(card => choice === 'all' || card.dataset.category === choice);
+  propsDecks.innerHTML = '';
+  if (!visible.length) return;
+
+  const splitAt = Math.ceil(visible.length / 2);
+  const deck1Cards = visible.slice(0, splitAt);
+  const deck2Cards = visible.length > 1 ? visible.slice(splitAt) : visible.slice(0);
+
+  propsDecks.appendChild(createDeck(deck1Cards, 'rtl'));
+  propsDecks.appendChild(createDeck(deck2Cards, 'ltr'));
+}
+
+renderPropsDecks('all');
 
 $$('[data-filter]').forEach((button, index, buttons) => {
   button.onclick = () => {
     const choice = button.dataset.filter;
     press(buttons, button);
-    $$('[data-category]').forEach(card => { card.hidden = choice !== 'all' && card.dataset.category !== choice; });
+    propCards.forEach(card => { card.hidden = choice !== 'all' && card.dataset.category !== choice; });
+    renderPropsDecks(choice);
   };
 });
+
+// Interactive Wealth Advisory bento cards (auto-glow sequential every 2 seconds)
+const wealthCards = $$('[data-wealth-card]');
+if (wealthCards.length) {
+  let activeWealthIndex = 0;
+  let wealthTimer;
+
+  function setWealthCard(idx) {
+    activeWealthIndex = (idx + wealthCards.length) % wealthCards.length;
+    wealthCards.forEach((c, i) => {
+      const active = i === activeWealthIndex;
+      c.classList.toggle('is-active', active);
+      c.setAttribute('aria-pressed', String(active));
+    });
+  }
+
+  function startWealthCycle() {
+    clearInterval(wealthTimer);
+    wealthTimer = setInterval(() => setWealthCard(activeWealthIndex + 1), 2000);
+  }
+
+  wealthCards.forEach((card, i) => {
+    card.onclick = () => {
+      setWealthCard(i);
+      startWealthCycle();
+    };
+  });
+
+  const wealthGroup = $('.wealth-cards');
+  if (wealthGroup) {
+    wealthGroup.addEventListener('mouseenter', () => clearInterval(wealthTimer));
+    wealthGroup.addEventListener('mouseleave', startWealthCycle);
+  }
+
+  setWealthCard(0);
+  startWealthCycle();
+}
 
 // News single-card carousel (5s auto-advance + touch/scroll swipe)
 const newsCarousel = $('[data-news-carousel]');

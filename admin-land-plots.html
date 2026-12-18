@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Admin CMS for managing Land and Plot inventory, verification tags, documentation, and availability on Sampatti Mantra.">
+    <meta name="theme-color" content="#082747">
+    <title>Land &amp; Plots Admin CMS | Sampatti Mantra</title>
+    <link rel="icon" href="assets/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@400;500&display=swap">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/buttons.css">
+    <link rel="stylesheet" href="css/cards.css">
+    <link rel="stylesheet" href="css/media.css">
+    <link rel="stylesheet" href="css/forms.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/pages/land-plots.css">
+    <link rel="stylesheet" href="css/backgrounds.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <!-- Header and menu -->
+    <header>
+      <div class="nav">
+        <a class="logo" href="index.html">
+          <img class="mark" src="assets/logo-mark-light.png" alt="" width="360" height="281">
+          <span><img class="word" src="assets/logo-word-light.png" alt="Sampatti Mantra" width="700" height="68"><small>Real Estate &nbsp;|&nbsp; Mutual Funds &nbsp;|&nbsp; Wealth Advisory</small></span>
+        </a>
+        <button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+        <nav class="links" id="links" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <div class="drop">
+            <button type="button" aria-expanded="false">Properties<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div>
+              <a href="properties.html">All properties</a>
+              <a href="residential.html">Residential Property</a>
+              <a href="commercial.html">Commercial Property</a>
+              <span class="drop-group">Land &amp; Plots</span>
+              <a class="drop-sub" href="explore-land.html">Explore Land</a>
+              <a class="drop-sub" href="explore-plots.html">Explore Plots</a>
+              <a href="location-guides.html">Location guides</a>
+              <a href="videos.html">Project videos</a>
+              <a href="news.html">Market news</a>
+            </div>
+          </div>
+          <a href="index.html#expertise">Wealth Advisory</a>
+          <a href="media-centre.html">Media Centre</a>
+          <a href="insights.html">Insights</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <a class="btn cta" href="contact.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.500h8M8 12.500h5"/></svg>Talk to Our Team</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="lp-hero">
+        <div class="wrap">
+          <h1>Land &amp; Plots Inventory CMS</h1>
+          <p>Add or update Land and Plot listings with category-specific fields, approval authorities, legal verification tags, documents, media, and availability. Changes sync immediately to Explore Land and Explore Plots.</p>
+          <div class="lp-switch">
+            <a class="btn gold" href="explore-land.html">View Explore Land</a>
+            <a class="btn outline" href="explore-plots.html">View Explore Plots</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="wrap">
+          <div class="cms-tabs">
+            <button id="tab-land" class="btn dark" type="button" aria-pressed="true">Land Management</button>
+            <button id="tab-plot" class="btn outline" type="button" aria-pressed="false">Plot Management</button>
+          </div>
+          <div class="cms-grid">
+            <div class="cms-panel">
+              <h2 style="margin-bottom:18px;font-size:1.75rem">Add / Edit Listing</h2>
+              <form class="cms-form" id="cms-form">
+                <label class="wide">Listing Title<input name="title" required placeholder="e.g. Agricultural Land – 2 Acres"></label>
+                <label>Classification<select name="category" required></select></label>
+                <label>Availability<select name="availability"><option>Available</option><option>Under Offer</option><option>Sold</option><option>Restricted / Non-Saleable</option></select></label>
+                <label>State<input name="state" required placeholder="e.g. Uttarakhand, Uttar Pradesh"></label>
+                <label>City<input name="city" required placeholder="e.g. Dehradun, Noida, Jaipur"></label>
+                <label>Locality<input name="locality" required placeholder="e.g. Sahastradhara Road"></label>
+                <label>Area / Sector<input name="areaName" placeholder="e.g. Sector 22D"></label>
+                <label>Area Size<input name="areaValue" type="number" step="0.01" min="0" required placeholder="e.g. 250"></label>
+                <label>Area Unit<select name="areaUnit"></select></label>
+                <label>Total Price (₹)<input name="priceTotal" type="number" min="0" placeholder="e.g. 15000000 (0 for Restricted)"></label>
+                <label>Price Per Unit<input name="pricePerUnit" placeholder="e.g. ₹60,000 / Sq. Yard"></label>
+                <label>Verified Land Use<input name="landUse" required placeholder="e.g. Residential / Agricultural"></label>
+                <label>Approval / Layout Status<select name="approvalStatus"></select></label>
+                <label class="wide">Approving Authority<input name="authority" placeholder="e.g. MDDA, DTCP, YEIDA, Revenue Authority"></label>
+                <div class="cms-custom-box" id="cms-custom-fields"></div>
+                <label>Image URL<input name="image" type="url" placeholder="https://..."></label>
+                <label>Video URL (Optional)<input name="videoUrl" type="url" placeholder="https://..."></label>
+                <label class="wide">Documentation Labels (comma-separated)<input name="documents" placeholder="e.g. Sanctioned layout map, Title chain, Khatauni extract"></label>
+                <label class="wide">Short Description<textarea name="shortDesc" rows="3" required placeholder="Summary of key features, connectivity and verification status"></textarea></label>
+                <div class="wide" style="display:flex;gap:12px;flex-wrap:wrap">
+                  <button class="btn gold" type="submit">Save Listing</button>
+                  <button class="btn outline" style="color:var(--navy);border-color:var(--navy)" id="cms-cancel-edit" type="button" hidden>Cancel Edit</button>
+                </div>
+                <p class="status wide" id="cms-status" role="status"></p>
+              </form>
+            </div>
+            <div>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px">
+                <h2 style="font-size:1.75rem">Current Inventory</h2>
+                <div style="display:flex;gap:8px;flex-wrap:wrap">
+                  <button class="btn dark" id="cms-export" type="button" style="padding:9px 14px;font-size:14px">Export JSON</button>
+                  <button class="btn outline" id="cms-reset" type="button" style="padding:9px 14px;font-size:14px;color:var(--navy);border-color:var(--navy)">Reset Defaults</button>
+                </div>
+              </div>
+              <div class="cms-list" id="cms-inventory-list"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+      <div class="wrap">
+        <div class="fgrid">
+          <div>
+            <a class="logo" href="index.html">
+              <img class="mark" src="assets/logo-mark-light.png" alt="" width="360" height="281">
+              <span><img class="word" src="assets/logo-word-light.png" alt="Sampatti Mantra" width="700" height="68"><small>Real Estate &nbsp;|&nbsp; Mutual Funds &nbsp;|&nbsp; Wealth Advisory</small></span>
+            </a>
+            <p>Real estate consultancy and AMFI-registered mutual fund distribution, across Dehradun, Noida, Greater Noida, Gurugram and Delhi.</p>
+            <a class="btn gold" href="contact.html" data-wa-community>Join WhatsApp Community</a>
+          </div>
+          <div>
+            <h3>Explore</h3>
+            <a href="properties.html">All properties</a>
+            <a href="residential.html">Residential Property</a>
+            <a href="commercial.html">Commercial Property</a>
+            <a href="explore-land.html">Explore Land</a>
+            <a href="explore-plots.html">Explore Plots</a>
+            <a href="about.html">About us</a>
+          </div>
+          <div>
+            <h3>Discover</h3>
+            <a href="media-centre.html">Media Centre</a>
+            <a href="news.html">Latest news</a>
+            <a href="videos.html">Social videos</a>
+            <a href="insights.html">Insights</a>
+            <a href="admin-land-plots.html">Inventory CMS</a>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <p>Plot No 41, VNV Workspaces, SIIDCUL IT PARK, Shahastradhara Road, Dehradun – 248013</p>
+            <p>WhatsApp Community: <a href="contact.html" data-wa-community><span>Join Community</span></a></p>
+            <p>Email: <a href="mailto:sampattimantra@gmail.com" data-email><span data-show="email">sampattimantra@gmail.com</span></a></p>
+            <p>Uttarakhand RERA: <span data-show="rera">UKREA12260000600</span></p>
+            <p>UP RERA: <span data-show="reraUp">UPRERAAGT24909</span></p>
+            <p>AMFI ARN: <span data-show="arn">ARN-367700</span></p>
+          </div>
+        </div>
+        <div class="legal">
+          <nav aria-label="Legal">
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms</a>
+            <a href="disclaimer.html">Disclaimer</a>
+          </nav>
+          <p>Mutual Fund investments are subject to market risks, read all scheme related documents carefully. Property availability, approvals, prices and project details must be verified before any decision. This website is for general information and does not promise returns or guarantee investment outcomes.</p>
+          <p>© <span id="year">2026</span> Sampatti Mantra. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <a class="wa" href="contact.html" data-wa-community aria-label="Join WhatsApp Community">
+      <span class="wa-circle"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg></span>
+      <span class="wa-tag">Join WhatsApp Community</span>
+    </a>
+    <div class="toast" role="status"></div>
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/land-plot-data.js"></script>
+    <script src="js/admin-land-plots.js"></script>
+  </body>
+</html>

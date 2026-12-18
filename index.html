@@ -3,13 +3,13 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Explore residential and commercial property opportunities and AMFI-registered mutual fund distribution services with Sampatti Mantra in Dehradun and Uttarakhand.">
+    <meta name="description" content="Explore residential, commercial, land and plot opportunities and AMFI-registered mutual fund distribution services with Sampatti Mantra.">
     <meta name="theme-color" content="#082747">
-    <title>Sampatti Mantra | Real Estate &amp; Mutual Fund Distribution in Dehradun</title>
+    <title>Sampatti Mantra | Real Estate, Land, Plots &amp; Mutual Fund Distribution</title>
     <link rel="icon" href="assets/favicon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@400;500&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@400;500&family=Great+Vibes&display=swap">
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/buttons.css">
     <link rel="stylesheet" href="css/cards.css">
@@ -19,8 +19,60 @@
     <link rel="stylesheet" href="css/header.css">
     <link rel="stylesheet" href="css/footer.css">
     <link rel="stylesheet" href="css/pages/home.css">
+    <link rel="stylesheet" href="css/backgrounds.css">
   </head>
   <body>
+    <div class="intro-splash" id="intro-splash" aria-label="Sampatti Mantra opening animation">
+      <div class="intro-grid" aria-hidden="true"></div>
+      <div class="intro-stage">
+        <div class="intro-glow" aria-hidden="true"></div>
+        <div class="intro-markwrap">
+        <span class="intro-ring" aria-hidden="true"></span>
+        <span class="intro-ring" aria-hidden="true"></span>
+        <svg class="intro-mark" viewBox="0 0 240 190" aria-hidden="true">
+          <defs>
+            <linearGradient id="smGold" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#f8e3a1"/>
+              <stop offset="45%" stop-color="#d7a84e"/>
+              <stop offset="100%" stop-color="#9c6e20"/>
+            </linearGradient>
+          </defs>
+          <!-- House roofline + left pillar -->
+          <path class="im-roof" d="M26 84 L120 16 L214 84" fill="none" stroke="url(#smGold)" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="im-chimney" d="M174 36 V58" fill="none" stroke="url(#smGold)" stroke-width="11" stroke-linecap="butt"/>
+          <path class="im-pillar" d="M54 146 V88 L68 78 V142 Z" fill="url(#smGold)"/>
+          <!-- 4-pane window -->
+          <g class="im-window" fill="url(#smGold)">
+            <rect x="108" y="54" width="10" height="10" rx="1"/>
+            <rect x="122" y="54" width="10" height="10" rx="1"/>
+            <rect x="108" y="68" width="10" height="10" rx="1"/>
+            <rect x="122" y="68" width="10" height="10" rx="1"/>
+          </g>
+          <!-- 4 rising growth bars -->
+          <g class="im-bars" fill="url(#smGold)">
+            <rect class="im-bar im-b1" x="86" y="122" width="14" height="26" rx="1.5"/>
+            <rect class="im-bar im-b2" x="110" y="106" width="14" height="42" rx="1.5"/>
+            <rect class="im-bar im-b3" x="134" y="88" width="14" height="58" rx="1.5"/>
+            <rect class="im-bar im-b4" x="158" y="70" width="14" height="68" rx="1.5"/>
+          </g>
+          <!-- Sweeping upward wealth wave & arrow -->
+          <path class="im-wave" d="M16 174 C56 138, 128 176, 174 166" fill="none" stroke="url(#smGold)" stroke-width="7.5" stroke-linecap="round"/>
+          <path class="im-arrow-stem" d="M108 158 C148 164, 186 134, 210 74" fill="none" stroke="url(#smGold)" stroke-width="7.5" stroke-linecap="round"/>
+          <polygon class="im-arrow-head" points="216,56 196,74 220,82" fill="url(#smGold)"/>
+        </svg>
+        </div>
+        <div class="intro-wordwrap">
+          <span class="intro-rule" aria-hidden="true"></span>
+          <div class="intro-wordmark"><img class="intro-word" src="assets/logo-word-light.png" alt="Sampatti Mantra" width="700" height="68"></div>
+          <div class="intro-tag">
+            <span></span>
+            <small>Real Estate &nbsp;|&nbsp; Mutual Funds &nbsp;|&nbsp; Wealth Advisory</small>
+            <span></span>
+          </div>
+        </div>
+      </div>
+      <button class="intro-skip" type="button" aria-label="Skip intro">Skip</button>
+    </div>
     <a class="skip" href="#main">Skip to content</a>
 
     <!-- Header and menu -->
@@ -28,28 +80,32 @@
       <div class="nav">
         <a class="logo" href="index.html">
           <img class="mark" src="assets/logo-mark-light.png" alt="" width="360" height="281">
-          <span><img class="word" src="assets/logo-word-light.png" alt="Sampatti Mantra" width="700" height="68"><small>Real Estate &nbsp;|&nbsp; Mutual Funds</small></span>
+          <span><img class="word" src="assets/logo-word-light.png" alt="Sampatti Mantra" width="700" height="68"><small>Real Estate &nbsp;|&nbsp; Mutual Funds &nbsp;|&nbsp; Wealth Advisory</small></span>
         </a>
         <button class="menu" type="button" aria-expanded="false" aria-controls="links">Menu</button>
         <nav class="links" id="links" aria-label="Main">
           <a href="index.html" aria-current="page">Home</a>
           <a href="about.html">About Us</a>
           <div class="drop">
-            <button type="button" aria-expanded="false">Real Estate<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <button type="button" aria-expanded="false">Properties<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
             <div>
               <a href="properties.html">All properties</a>
-              <a href="residential.html">Residential</a>
-              <a href="commercial.html">Commercial</a>
+              <a href="residential.html">Residential Property</a>
+              <a href="commercial.html">Commercial Property</a>
+              <span class="drop-group">Land &amp; Plots</span>
+              <a class="drop-sub" href="explore-land.html">Explore Land</a>
+              <a class="drop-sub" href="explore-plots.html">Explore Plots</a>
               <a href="location-guides.html">Location guides</a>
               <a href="videos.html">Project videos</a>
               <a href="news.html">Market news</a>
             </div>
           </div>
+          <a href="#expertise">Wealth Advisory</a>
           <a href="media-centre.html">Media Centre</a>
           <a href="insights.html">Insights</a>
           <a href="contact.html">Contact</a>
         </nav>
-        <a class="btn cta" href="contact.html" data-phone><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3 9 8 7 10c1 3 4 6 7 7l2-2 5 3c0 2-1 3-3 3C10 20 4 14 3 6c0-2 1-3 3-3"/></svg>Talk to Our Team</a>
+        <a class="btn cta" href="contact.html"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.500h8M8 12.500h5"/></svg>Talk to Our Team</a>
       </div>
     </header>
 
@@ -57,9 +113,9 @@
     <main id="main">
       <section class="hero" id="home">
         <div class="wrap">
-          <p class="kicker">Real Estate &amp; Wealth Solutions | Dehradun</p>
+          <p class="kicker">Real Estate &amp; Wealth Solutions</p>
           <h1>Find Your Place.<br>Shape Your Wealth.</h1>
-          <p class="sub">Thoughtful property opportunities and mutual fund distribution across Dehradun and Uttarakhand.</p>
+          <p class="sub">Thoughtful property, land and plot opportunities paired with mutual fund distribution across key Indian markets.</p>
           <div class="actions">
             <a class="btn gold" href="properties.html">Explore Properties <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a>
             <a class="btn outline" href="contact.html">Connect With Us</a>
@@ -68,15 +124,16 @@
             <div class="tabs" role="group" aria-label="Property category">
               <button class="tab" type="button" aria-pressed="true" data-kind="Residential"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 9-8 9 8M5 10v11h5v-6h4v6h5V10"/></svg>Residential</button>
               <button class="tab" type="button" aria-pressed="false" data-kind="Commercial"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V3h10v18m0-12h6v12M2 21h20M7 7h1m3 0h1M7 11h1m3 0h1M7 15h1m3 0h1m5-2v1m0 3v1"/></svg>Commercial</button>
+              <button class="tab" type="button" aria-pressed="false" data-kind="Land & Plots"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17 9 11l4 4 8-8M3 21h18"/></svg>Land &amp; Plots</button>
             </div>
             <div class="row">
-              <label class="field"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12M12 7.5a2.5 2.5 0 1 0 .01 0"/></svg><select name="area" aria-label="Location"><option value="">Choose a location</option><option>Dehradun</option><option>Mussoorie</option><option>Rishikesh</option><option>Haridwar</option><option>Haldwani</option><option>Other Uttarakhand</option></select></label>
+              <label class="field"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-7 7-12a7 7 0 0 0-14 0c0 5 7 12 7 12M12 7.5a2.5 2.5 0 1 0 .01 0"/></svg><select name="area" aria-label="Location"><option value="">Choose a location</option><option>Noida</option><option>Greater Noida</option><option>Yamuna Expressway</option><option>Gurugram</option><option>Dehradun</option></select></label>
               <label class="field"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5M3 12l9 5 9-5M3 16l9 5 9-5"/></svg><select name="ptype" aria-label="Property type"></select></label>
               <button class="btn gold">Explore <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
             </div>
           </form>
           <div class="trust">
-            <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a6 6 0 1 0 .01 0M12 5.500a2.500 2.500 0 1 0 .01 0M8.500 13 7 22l5-3 5 3-1.500-9"/></svg>Uttarakhand RERA Registered</span>
+            <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a6 6 0 1 0 .01 0M12 5.500a2.500 2.500 0 1 0 .01 0M8.500 13 7 22l5-3 5 3-1.500-9"/></svg>RERA Registered</span>
             <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 12c0 4 14 4 14 0s-14-4-14 0v7c0 4 14 4 14 0v-7M8 15.500c0 4 14 4 14 0M2 6c0 3 12 3 12 0S2 3 2 6v12c0 1 2 2 4 2M2 10c0 1 2 2 4 2M2 14c0 1 2 2 4 2"/></svg>AMFI-Registered Mutual Fund Distributor</span>
           </div>
         </div>
@@ -142,12 +199,12 @@
       <section class="section" id="video">
         <div class="wrap split">
           <button class="frame" type="button" data-video aria-label="Play the latest Sampatti Mantra video">
-            <img loading="lazy" width="1600" height="900" src="assets/youtube-thumbnail.jpeg" alt="Dehradun Overload? — Sampatti Mantra YouTube video">
+            <img loading="lazy" width="1600" height="900" src="assets/youtube-thumbnail.jpeg" alt="Sampatti Mantra market insights YouTube video">
             <span class="play yt" aria-hidden="true"><svg viewBox="0 0 68 48"><path d="M66.52 7.74c-.78-2.93-2.49-5.41-5.42-6.19C55.79.13 34 0 34 0S12.21.13 6.9 1.55c-2.93.78-4.63 3.26-5.42 6.19C.06 13.05 0 24 0 24s.06 10.95 1.48 16.26c.78 2.93 2.49 5.41 5.42 6.19C12.21 47.87 34 48 34 48s21.79-.13 27.1-1.55c2.93-.78 4.64-3.26 5.42-6.19C67.94 34.95 68 24 68 24s-.06-10.95-1.48-16.26z" fill="#FF0000"/><path d="M45 24 27 14v20" fill="#FFFFFF"/></svg></span>
           </button>
           <div>
             <h2>Explore the market with a little more clarity.</h2>
-            <p>Our latest video takes a closer look at property opportunities and the questions worth asking before making a real estate decision in Dehradun.</p>
+            <p>Our latest video takes a closer look at property opportunities and the questions worth asking before making a real estate decision.</p>
             <p>Watch the walkthrough, understand the location and explore the key details with the Sampatti Mantra team.</p>
             <div class="actions">
               <button class="btn dark" type="button" data-video>Watch latest video</button>
@@ -158,114 +215,289 @@
       </section>
       <section class="section soft" id="properties">
         <div class="wrap">
-          <h2 class="gap">Explore properties</h2>
+          <h2 class="gap">Featured projects</h2>
           <div class="filters" role="group" aria-label="Filter properties">
             <button type="button" aria-pressed="true" data-filter="all">All properties</button>
             <button type="button" aria-pressed="false" data-filter="Residential">Residential</button>
             <button type="button" aria-pressed="false" data-filter="Commercial">Commercial</button>
+            <button type="button" aria-pressed="false" data-filter="Land & Plots">Land &amp; Plots</button>
           </div>
           <div class="grid">
-            <article class="card" data-category="Residential">
-              <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&h=675&q=80" alt="White contemporary villa with a pool">
+            <article class="card" data-category="Residential" data-type="Apartment" data-area="Noida">
+              <img loading="lazy" width="900" height="675" src="assets/projects/m3m-the-cullinan-1.webp" alt="M3M The Cullinan, developer render">
               <div>
-                <p class="meta">Residential | Dehradun, Uttarakhand</p>
-                <h3>Contemporary Homes &amp; Villas</h3>
-                <p>Explore selected residential opportunities and request current project details.</p>
+                <p class="meta">Residential | Sector 94, Noida</p>
+                <h3><a href="project-m3m-the-cullinan.html">M3M The Cullinan</a></h3>
+                <p>Luxury 3, 4 and 5 BHK homes in Sector 94, beside the Noida Expressway.</p>
                 <div class="foot">
                   <b>Price on enquiry</b>
-                  <a class="link" href="property-villas.html">View details</a>
+                  <a class="link" href="project-m3m-the-cullinan.html" aria-label="View details of M3M The Cullinan">View details</a>
                 </div>
                 <div class="card-actions">
-                  <a class="btn wa-btn" href="https://wa.me/919811913512" data-wa="I would like to enquire about Contemporary Homes & Villas." target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg>WhatsApp</a>
-                  <a class="btn dark call-btn" href="tel:+919811913512" data-phone><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3 9 8 7 10c1 3 4 6 7 7l2-2 5 3c0 2-1 3-3 3C10 20 4 14 3 6c0-2 1-3 3-3"/></svg>Call</a>
+                  <a class="btn wa-btn" href="contact.html" data-wa-community><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg>WhatsApp Community</a>
                 </div>
               </div>
             </article>
-            <article class="card" data-category="Residential">
-              <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1764996915324-91919cee14d3?auto=format&fit=crop&w=900&h=675&q=80" alt="Apartment building with balconies and trees">
+            <article class="card" data-category="Residential" data-type="Apartment" data-area="Gurugram">
+              <img loading="lazy" width="900" height="675" src="assets/projects/max-estate-360-1.webp" alt="Max Estates Estate 360, developer render">
               <div>
-                <p class="meta">Residential | Dehradun, Uttarakhand</p>
-                <h3>Modern Apartment Living</h3>
-                <p>Review location, configuration, amenities and verified project information.</p>
+                <p class="meta">Residential | Sector 36A, Gurugram</p>
+                <h3><a href="project-max-estate-360.html">Max Estates Estate 360</a></h3>
+                <p>Low-density 3 and 4 BHK homes surrounded by green landscapes.</p>
                 <div class="foot">
                   <b>Price on enquiry</b>
-                  <a class="link" href="property-apartments.html">View details</a>
+                  <a class="link" href="project-max-estate-360.html" aria-label="View details of Max Estates Estate 360">View details</a>
                 </div>
                 <div class="card-actions">
-                  <a class="btn wa-btn" href="https://wa.me/919811913512" data-wa="I would like to enquire about Modern Apartment Living." target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg>WhatsApp</a>
-                  <a class="btn dark call-btn" href="tel:+919811913512" data-phone><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3 9 8 7 10c1 3 4 6 7 7l2-2 5 3c0 2-1 3-3 3C10 20 4 14 3 6c0-2 1-3 3-3"/></svg>Call</a>
+                  <a class="btn wa-btn" href="contact.html" data-wa-community><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg>WhatsApp Community</a>
                 </div>
               </div>
             </article>
-            <article class="card" data-category="Commercial">
-              <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&h=675&q=80" alt="Open office with a meeting table">
+            <article class="card" data-category="Residential" data-type="Apartment" data-area="Greater Noida">
+              <img loading="lazy" width="900" height="675" src="assets/projects/gaur-the-islands-1.webp" alt="Gaurs The Islands, developer render">
               <div>
-                <p class="meta">Commercial | Dehradun, Uttarakhand</p>
-                <h3>Commercial Spaces</h3>
-                <p>Explore office, retail and commercial property options with our team.</p>
+                <p class="meta">Residential | Jaypee Greens, near Pari Chowk, Greater Noida</p>
+                <h3><a href="project-gaur-the-islands.html">Gaurs The Islands</a></h3>
+                <p>Golf-view 4 and 5 BHK residences inside Jaypee Greens.</p>
                 <div class="foot">
                   <b>Price on enquiry</b>
-                  <a class="link" href="property-offices.html">View details</a>
+                  <a class="link" href="project-gaur-the-islands.html" aria-label="View details of Gaurs The Islands">View details</a>
                 </div>
                 <div class="card-actions">
-                  <a class="btn wa-btn" href="https://wa.me/919811913512" data-wa="I would like to enquire about Commercial Spaces." target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg>WhatsApp</a>
-                  <a class="btn dark call-btn" href="tel:+919811913512" data-phone><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3 9 8 7 10c1 3 4 6 7 7l2-2 5 3c0 2-1 3-3 3C10 20 4 14 3 6c0-2 1-3 3-3"/></svg>Call</a>
+                  <a class="btn wa-btn" href="contact.html" data-wa-community><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg>WhatsApp Community</a>
+                </div>
+              </div>
+            </article>
+            <article class="card" data-category="Residential" data-type="Apartment" data-area="Dehradun">
+              <img loading="lazy" width="900" height="675" src="assets/projects/excentia-tatva-1.webp" alt="Excentia Tatva, developer render">
+              <div>
+                <p class="meta">Residential | Rajpur Road, Dehradun</p>
+                <h3><a href="project-excentia-tatva.html">Excentia Tatva</a></h3>
+                <p>IGBC Gold pre-certified 3 and 4 BHK homes with mountain views.</p>
+                <div class="foot">
+                  <b>Price on enquiry</b>
+                  <a class="link" href="project-excentia-tatva.html" aria-label="View details of Excentia Tatva">View details</a>
+                </div>
+                <div class="card-actions">
+                  <a class="btn wa-btn" href="contact.html" data-wa-community><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg>WhatsApp Community</a>
+                </div>
+              </div>
+            </article>
+            <article class="card" data-category="Residential" data-type="Apartment" data-area="Greater Noida">
+              <img loading="lazy" width="900" height="675" src="assets/projects/sobha-rivana-1.webp" alt="SOBHA Rivana, developer render">
+              <div>
+                <p class="meta">Residential | Sector 1, Greater Noida West</p>
+                <h3><a href="project-sobha-rivana.html">SOBHA Rivana</a></h3>
+                <p>SOBHA's residential towers with lap and leisure pools in Greater Noida West.</p>
+                <div class="foot">
+                  <b>Price on enquiry</b>
+                  <a class="link" href="project-sobha-rivana.html" aria-label="View details of SOBHA Rivana">View details</a>
+                </div>
+                <div class="card-actions">
+                  <a class="btn wa-btn" href="contact.html" data-wa-community><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg>WhatsApp Community</a>
+                </div>
+              </div>
+            </article>
+            <article class="card" data-category="Residential" data-type="Apartment" data-area="Greater Noida">
+              <img loading="lazy" width="900" height="675" src="assets/projects/ace-terra-1.webp" alt="ACE Terra, developer render">
+              <div>
+                <p class="meta">Residential | Sector 22D, Greater Noida</p>
+                <h3><a href="project-ace-terra.html">ACE Terra</a></h3>
+                <p>3 and 4 BHK homes with resort-style pools in Sector 22D.</p>
+                <div class="foot">
+                  <b>Price on enquiry</b>
+                  <a class="link" href="project-ace-terra.html" aria-label="View details of ACE Terra">View details</a>
+                </div>
+                <div class="card-actions">
+                  <a class="btn wa-btn" href="contact.html" data-wa-community><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg>WhatsApp Community</a>
+                </div>
+              </div>
+            </article>
+            <article class="card" data-category="Commercial" data-type="Mixed Use" data-area="Noida">
+              <img loading="lazy" width="900" height="675" src="assets/projects/m3m-the-line-1.webp" alt="M3M The Line, developer render">
+              <div>
+                <p class="meta">Commercial | Sector 72, Noida</p>
+                <h3><a href="project-m3m-the-line.html">M3M The Line</a></h3>
+                <p>High-street retail with studio apartments in Sector 72.</p>
+                <div class="foot">
+                  <b>Price on enquiry</b>
+                  <a class="link" href="project-m3m-the-line.html" aria-label="View details of M3M The Line">View details</a>
+                </div>
+                <div class="card-actions">
+                  <a class="btn wa-btn" href="contact.html" data-wa-community><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg>WhatsApp Community</a>
+                </div>
+              </div>
+            </article>
+            <article class="card" data-category="Commercial" data-type="Office Space" data-area="Noida">
+              <img loading="lazy" width="900" height="675" src="assets/projects/fairfox-eon-1.webp" alt="Fairfox EON (Eye of Noida), developer render">
+              <div>
+                <p class="meta">Commercial | Sector 140A, Noida Expressway</p>
+                <h3><a href="project-fairfox-eon.html">Fairfox EON (Eye of Noida)</a></h3>
+                <p>IT office space and retail on the Noida Expressway.</p>
+                <div class="foot">
+                  <b>Price on enquiry</b>
+                  <a class="link" href="project-fairfox-eon.html" aria-label="View details of Fairfox EON (Eye of Noida)">View details</a>
+                </div>
+                <div class="card-actions">
+                  <a class="btn wa-btn" href="contact.html" data-wa-community><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg>WhatsApp Community</a>
+                </div>
+              </div>
+            </article>
+            <article class="card" data-category="Commercial" data-type="Mixed Use" data-area="Dehradun">
+              <img loading="lazy" width="900" height="675" src="assets/projects/doon-anandam-1.webp" alt="Doon Anandam, developer render">
+              <div>
+                <p class="meta">Commercial | IT Park (SIIDCUL), Sahastradhara Road, Dehradun</p>
+                <h3><a href="project-doon-anandam.html">Doon Anandam</a></h3>
+                <p>Serviced apartments with retail at the Dehradun IT Park.</p>
+                <div class="foot">
+                  <b>Price on enquiry</b>
+                  <a class="link" href="project-doon-anandam.html" aria-label="View details of Doon Anandam">View details</a>
+                </div>
+                <div class="card-actions">
+                  <a class="btn wa-btn" href="contact.html" data-wa-community><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg>WhatsApp Community</a>
+                </div>
+              </div>
+            </article>
+            <article class="card" data-category="Land & Plots">
+              <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=2400&h=1800&q=92&usm=12" alt="Open agricultural and development land parcels">
+              <div>
+                <p class="meta">Land &amp; Plots | Multi-State Discovery</p>
+                <h3>Explore Land (7 Categories)</h3>
+                <p>Agricultural, Residential, Commercial, Industrial, Institutional, Green Belt &amp; Restricted classifications.</p>
+                <div class="foot">
+                  <b>6 Land Filters</b>
+                  <a class="link" href="explore-land.html">Explore Land</a>
+                </div>
+                <div class="card-actions">
+                  <a class="btn wa-btn" href="contact.html" data-wa-community><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg>WhatsApp Community</a>
+                </div>
+              </div>
+            </article>
+            <article class="card" data-category="Land & Plots">
+              <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2400&h=1800&q=92&usm=12" alt="Plotted residential and commercial development">
+              <div>
+                <p class="meta">Land &amp; Plots | Layout Verification</p>
+                <h3>Explore Plots (5 Categories)</h3>
+                <p>Residential, Commercial, Agricultural, Industrial &amp; Institutional plots with approval and road-width filters.</p>
+                <div class="foot">
+                  <b>6 Plot Filters</b>
+                  <a class="link" href="explore-plots.html">Explore Plots</a>
+                </div>
+                <div class="card-actions">
+                  <a class="btn wa-btn" href="contact.html" data-wa-community><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg>WhatsApp Community</a>
                 </div>
               </div>
             </article>
           </div>
+          <div class="props-decks" id="props-decks" aria-label="Property deck showcase"></div>
           <p class="note"><a class="btn dark" href="properties.html">View all properties</a></p>
         </div>
       </section>
-      <section class="section people" id="about">
+      <section class="section people about-promo-section" id="about">
         <div class="wrap">
-          <div class="head">
-            <h2>About the Sampatti Mantra team</h2>
-            <p>We are a Dehradun-based team working across real estate and mutual fund distribution. We take time to understand what you need, share what we know about the local market and stay reachable through the process.</p>
+          <div class="about-promo">
+            <div class="promo-copy">
+              <div class="promo-panel">
+                <p class="promo-kicker">Real Estate &nbsp;|&nbsp; Mutual Funds</p>
+                <h2><span class="promo-script">Meet</span> The Sampatti Mantra Team</h2>
+                <p>A property and wealth advisory team working across real estate and mutual fund distribution. We take time to understand what you need, share transparent market insights and stay reachable through the process.</p>
+                <div class="promo-badge" aria-hidden="true">
+                  <span>One team</span>
+                  <b>2-in-1</b>
+                  <span>Property + Wealth</span>
+                </div>
+              </div>
+              <div class="promo-body">
+                <a class="btn gold promo-cta" href="contact.html">Meet with our team</a>
+                <ul class="promo-list">
+                  <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.700 2.500L16 9.500"/></svg>Verified project documents</li>
+                  <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.700 2.500L16 9.500"/></svg>Residential &amp; commercial</li>
+                  <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.700 2.500L16 9.500"/></svg>Land &amp; plot guidance</li>
+                  <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.700 2.500L16 9.500"/></svg>AMFI-registered mutual funds</li>
+                  <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.700 2.500L16 9.500"/></svg>Transparent market insights</li>
+                  <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.700 2.500L16 9.500"/></svg>Support after the decision</li>
+                </ul>
+              </div>
+            </div>
+            <div class="promo-stack">
+              <figure>
+                <img src="assets/images/team/team-reception-sm.webp" srcset="assets/images/team/team-reception-sm.webp 800w, assets/images/team/team-reception.webp 2000w" sizes="(max-width: 900px) 90vw, 460px" width="800" height="480" loading="lazy" decoding="async" alt="The Sampatti Mantra team standing together at the reception of their Dehradun office">
+              </figure>
+              <figure>
+                <img src="assets/images/team/team-discussion-sm.webp" srcset="assets/images/team/team-discussion-sm.webp 800w, assets/images/team/team-discussion.webp 1500w" sizes="(max-width: 900px) 90vw, 460px" width="800" height="670" loading="lazy" decoding="async" alt="Sampatti Mantra's founder in discussion with the team around the meeting table">
+              </figure>
+              <figure>
+                <img src="assets/images/team/team-lounge-sm.webp" srcset="assets/images/team/team-lounge-sm.webp 800w, assets/images/team/team-lounge.webp 1200w" sizes="(max-width: 900px) 90vw, 460px" width="800" height="491" loading="lazy" decoding="async" alt="Team members sitting together on the tiered seating in the office lounge">
+              </figure>
+            </div>
           </div>
-          <div class="grid">
-            <article class="member">
-              <div class="portrait">
-                <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="78" r="36"/><path d="M28 200c0-46 32-70 72-70s72 24 72 70z"/></svg>
-              </div>
-              <span class="line"></span>
-              <span class="line"></span>
-            </article>
-            <article class="member">
-              <div class="portrait">
-                <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="78" r="36"/><path d="M28 200c0-46 32-70 72-70s72 24 72 70z"/></svg>
-              </div>
-              <span class="line"></span>
-              <span class="line"></span>
-            </article>
-            <article class="member">
-              <div class="portrait">
-                <svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="78" r="36"/><path d="M28 200c0-46 32-70 72-70s72 24 72 70z"/></svg>
-              </div>
-              <span class="line"></span>
-              <span class="line"></span>
-            </article>
-          </div>
-          <p class="note"><a class="btn gold" href="contact.html">Meet with our team</a></p>
         </div>
       </section>
-      <section class="section team" id="expertise">
-        <div class="wrap split">
-          <img loading="lazy" width="1200" height="1200" src="https://images.unsplash.com/photo-1695722099520-564bb36a3a6b?auto=format&fit=crop&w=1200&h=1200&q=80" alt="Historic campus with a clock tower in Dehradun">
-          <div>
-            <h2>Local knowledge makes every property conversation better.</h2>
-            <p>Discover how the Sampatti Mantra team follows the Dehradun real estate market. From understanding neighbourhoods and project plans to reviewing the questions buyers should ask, our aim is to make property research more informed.</p>
-            <ul class="points">
-              <li><b>Dehradun market insights</b>Localities, connectivity and development updates.</li>
-              <li><b>Buyer education</b>Due diligence, approvals and key questions.</li>
-              <li><b>Project understanding</b>Compare plans, layouts and project features.</li>
-              <li><b>Personal consultation</b>Discuss your requirements with the team.</li>
-            </ul>
-            <a class="btn dark" href="contact.html">Connect with our team</a>
-            <div class="plans">
-              <a class="link" href="residential.html#plans">Residential project plans</a>
-              <a class="link" href="commercial.html#plans">Commercial project plans</a>
-              <a class="link" href="location-guides.html">Dehradun location guides</a>
+      <section class="section wealth-section" id="expertise">
+        <div class="wrap">
+          <div class="wealth-bento">
+            <div class="wealth-stage">
+              <img class="wealth-rings" loading="lazy" width="2780" height="3840" src="assets/wealth-advisory-card-1440.webp" srcset="assets/wealth-advisory-card-1440.webp 1440w, assets/wealth-advisory-card.webp 2780w" sizes="(max-width: 900px) 100vw, 75vw" alt="Financial consultation and wealth advisory planning desk">
+
+              <div class="wealth-hook">
+                <p>Market noise slowing down your wealth decisions? Unsure how to balance SIPs, lump sums, and property capital? You’re in the right place.</p>
+              </div>
+
+              <div class="wealth-cut-tr">
+                <h2>Wealth advisory consultations</h2>
+                <p>Clarity is the foundation of long-term wealth. Combining goal-based planning with AMFI-registered mutual fund distribution, Sampatti Mantra helps structure your investments with purpose.</p>
+              </div>
+
+              <div class="wealth-cut-bl" role="group" aria-label="Advisory focus areas">
+                <a class="wealth-stat is-active" href="article-3.html">
+                  <div>
+                    <strong>Goal-Based SIPs</strong>
+                    <span>Disciplined monthly wealth building</span>
+                  </div>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+                <a class="wealth-stat" href="insights.html">
+                  <div>
+                    <strong>Lump Sum Mix</strong>
+                    <span>Horizon, liquidity &amp; asset balance</span>
+                  </div>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+                <a class="wealth-stat" href="contact.html">
+                  <div>
+                    <strong>1-on-1 Review</strong>
+                    <span>Personal consultation with our team</span>
+                  </div>
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+              </div>
+
+              <div class="wealth-cards" role="group" aria-label="Wealth consultation pillars">
+                <button class="wealth-card" type="button" data-wealth-card="0" aria-pressed="false">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v3m0 12v3M3 12h3m12 0h3"/></svg>
+                  <span>Goal Mapping</span>
+                </button>
+                <button class="wealth-card is-active" type="button" data-wealth-card="1" aria-pressed="true">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16M6 15l4-4 3 3 6-7M15 7h4v4"/></svg>
+                  <span>SIP &amp; Lump Sum</span>
+                </button>
+                <button class="wealth-card" type="button" data-wealth-card="2" aria-pressed="false">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 7v5c0 5 3.4 8.5 8 9.8 4.6-1.3 8-4.8 8-9.8V7l-8-4z"/><path d="m9 12 2 2 4-4"/></svg>
+                  <span>Risk Profiling</span>
+                </button>
+                <button class="wealth-card" type="button" data-wealth-card="3" aria-pressed="false">
+                  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v10H7l-3 3V6z"/><path d="M8 10h8M8 13h5"/></svg>
+                  <span>Advisory Desk</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="wealth-foot">
+              <div class="wealth-foot-actions">
+                <a class="btn dark" href="contact.html">Book a wealth consultation</a>
+                <a class="btn wa-btn" href="contact.html" data-wa-community>Join WhatsApp Community</a>
+              </div>
+              <p class="risk-note">Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</p>
             </div>
           </div>
         </div>
@@ -273,29 +505,29 @@
       <section class="section soft" id="news">
         <div class="wrap">
           <div class="head">
-            <h2>News from the region</h2>
-            <p>Property, infrastructure and market developments relevant to Dehradun and Uttarakhand.</p>
+            <h2>News &amp; Market Updates</h2>
+            <p>Property, infrastructure and regulatory developments shaping real estate corridors.</p>
           </div>
           <div class="news-carousel" data-news-carousel>
-            <div class="news-track" tabindex="0" aria-label="News from the region">
+            <div class="news-track" tabindex="0" aria-label="News and market updates">
               <article class="card">
-                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1604342117725-bbe73c0c7faa?auto=format&fit=crop&w=900&h=675&q=80" alt="Road through a forest in Dehradun">
+                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1604342117725-bbe73c0c7faa?auto=format&fit=crop&w=2400&h=1800&q=92&usm=12" alt="Tree-lined highway corridor">
                 <div>
                   <p class="meta">Infrastructure</p>
-                  <h3>Development updates shaping Dehradun</h3>
+                  <h3>Infrastructure updates shaping emerging corridors</h3>
                   <a class="link" href="news-1.html">Read news</a>
                 </div>
               </article>
               <article class="card">
-                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1779976955613-b74623824d1c?auto=format&fit=crop&w=900&h=675&q=80" alt="Modern residential towers under a clear sky">
+                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1779976955613-b74623824d1c?auto=format&fit=crop&w=2400&h=1800&q=92&usm=12" alt="Modern residential towers under a clear sky">
                 <div>
                   <p class="meta">Real estate</p>
-                  <h3>What is changing in Uttarakhand’s property market?</h3>
+                  <h3>What is changing in today’s property market?</h3>
                   <a class="link" href="news-2.html">Read news</a>
                 </div>
               </article>
               <article class="card">
-                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&h=675&q=80" alt="Glass-walled office corridor">
+                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=2400&h=1800&q=92&usm=12" alt="Glass-walled office corridor">
                 <div>
                   <p class="meta">Commercial</p>
                   <h3>Commercial property and business activity</h3>
@@ -323,37 +555,37 @@
           </div>
           <div class="reels">
             <a class="reel" href="videos.html">
-              <img loading="lazy" width="600" height="880" src="https://images.unsplash.com/photo-1785402231092-859d0a6c4397?auto=format&fit=crop&w=600&h=880&q=80" alt="Neutral modern living room">
+              <img loading="lazy" width="600" height="880" src="https://images.unsplash.com/photo-1785402231092-859d0a6c4397?auto=format&fit=crop&w=1600&h=2346&q=92&usm=12" alt="Neutral modern living room">
               <span class="mini"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
               <span class="cap"><small>Property visit</small>A closer look at a home</span>
             </a>
             <a class="reel" href="videos.html">
-              <img loading="lazy" width="600" height="880" src="https://images.unsplash.com/photo-1584900364818-b43aad8115d2?auto=format&fit=crop&w=600&h=880&q=80" alt="Cable cars above the green hills">
+              <img loading="lazy" width="600" height="880" src="https://images.unsplash.com/photo-1584900364818-b43aad8115d2?auto=format&fit=crop&w=1600&h=2346&q=92&usm=12" alt="Cable cars above the green hills">
               <span class="mini"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
-              <span class="cap"><small>Local update</small>Exploring the hills around Dehradun</span>
+              <span class="cap"><small>Local update</small>Exploring emerging growth corridors</span>
             </a>
             <a class="reel" href="videos.html">
-              <img loading="lazy" width="600" height="880" src="https://images.unsplash.com/photo-1625973937402-2a4d12bff645?auto=format&fit=crop&w=600&h=880&q=80" alt="Hillside town buildings in Uttarakhand">
+              <img loading="lazy" width="600" height="880" src="https://images.unsplash.com/photo-1625973937402-2a4d12bff645?auto=format&fit=crop&w=1600&h=2346&q=92&usm=12" alt="Hillside town buildings">
               <span class="mini"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
               <span class="cap"><small>Team activity</small>Out in the field</span>
             </a>
             <a class="reel" href="videos.html">
-              <img loading="lazy" width="600" height="880" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=600&h=880&q=80" alt="Calculator and financial papers">
+              <img loading="lazy" width="600" height="880" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1600&h=2346&q=92&usm=12" alt="Calculator and financial papers">
               <span class="mini"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
               <span class="cap"><small>Quick explainer</small>Making sense of investing</span>
             </a>
           </div>
           <p class="center"><a class="btn dark" href="videos.html">View all videos</a></p>
           <div class="social-links" aria-label="Social media channels">
-            <button class="social-icon fb" type="button" data-link="facebook" aria-label="Facebook">
+            <a class="social-icon fb" href="https://www.facebook.com/profile.php?id=61597361543679" target="_blank" rel="noopener" aria-label="Facebook">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></svg>
-            </button>
-            <button class="social-icon ig" type="button" data-link="instagram" aria-label="Instagram">
+            </a>
+            <a class="social-icon ig" href="https://www.instagram.com/sampattimantra?cnvx=MjdzNW5oMzk2NTRv" target="_blank" rel="noopener" aria-label="Instagram">
               <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
-            </button>
-            <button class="social-icon yt" type="button" data-link="youtube" aria-label="YouTube">
+            </a>
+            <a class="social-icon yt" href="https://www.youtube.com/@VishalSinghSM" target="_blank" rel="noopener" aria-label="YouTube">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><path d="M9.75 15.02 15.5 11.75 9.75 8.48v6.54z" fill="#fff"/></svg>
-            </button>
+            </a>
           </div>
         </div>
       </section>
@@ -361,21 +593,21 @@
         <div class="wrap">
           <div class="head">
             <h2>Insights worth exploring</h2>
-            <p>Helpful reading on the Dehradun property market and mutual fund basics.</p>
+            <p>Helpful reading on property due diligence and mutual fund basics.</p>
           </div>
           <div class="marquee">
             <div class="marquee-track">
               <article class="card">
-                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&h=675&q=80" alt="Model house beside a set of keys">
+                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=2400&h=1800&q=92&usm=12" alt="Model house beside a set of keys">
                 <div>
-                  <p class="meta">Dehradun real estate</p>
-                  <h3>What should you check before buying property in Dehradun?</h3>
+                  <p class="meta">Real estate guide</p>
+                  <h3>What should you check before buying property?</h3>
                   <p>A practical guide to location, documentation, approvals and due diligence.</p>
                   <a class="link" href="article-1.html">Read article</a>
                 </div>
               </article>
               <article class="card">
-                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&h=675&q=80" alt="Glass office towers seen from below">
+                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2400&h=1800&q=92&usm=12" alt="Glass office towers seen from below">
                 <div>
                   <p class="meta">Property education</p>
                   <h3>Residential vs commercial property: key differences</h3>
@@ -384,7 +616,7 @@
                 </div>
               </article>
               <article class="card">
-                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=900&h=675&q=80" alt="Young plant growing from coins">
+                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=2400&h=1800&q=92&usm=12" alt="Young plant growing from coins">
                 <div>
                   <p class="meta">Investor education</p>
                   <h3>SIP and lump sum: understanding the basics</h3>
@@ -393,16 +625,16 @@
                 </div>
               </article>
               <article class="card" aria-hidden="true">
-                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&h=675&q=80" alt="">
+                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=2400&h=1800&q=92&usm=12" alt="">
                 <div>
-                  <p class="meta">Dehradun real estate</p>
-                  <h3>What should you check before buying property in Dehradun?</h3>
+                  <p class="meta">Real estate guide</p>
+                  <h3>What should you check before buying property?</h3>
                   <p>A practical guide to location, documentation, approvals and due diligence.</p>
                   <a class="link" href="article-1.html" tabindex="-1">Read article</a>
                 </div>
               </article>
               <article class="card" aria-hidden="true">
-                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=900&h=675&q=80" alt="">
+                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2400&h=1800&q=92&usm=12" alt="">
                 <div>
                   <p class="meta">Property education</p>
                   <h3>Residential vs commercial property: key differences</h3>
@@ -411,7 +643,7 @@
                 </div>
               </article>
               <article class="card" aria-hidden="true">
-                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=900&h=675&q=80" alt="">
+                <img loading="lazy" width="900" height="675" src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=2400&h=1800&q=92&usm=12" alt="">
                 <div>
                   <p class="meta">Investor education</p>
                   <h3>SIP and lump sum: understanding the basics</h3>
@@ -432,18 +664,19 @@
           <div>
             <a class="logo" href="index.html">
               <img class="mark" src="assets/logo-mark-light.png" alt="" width="360" height="281">
-              <span><img class="word" src="assets/logo-word-light.png" alt="Sampatti Mantra" width="700" height="68"><small>Real Estate &nbsp;|&nbsp; Mutual Funds</small></span>
+              <span><img class="word" src="assets/logo-word-light.png" alt="Sampatti Mantra" width="700" height="68"><small>Real Estate &nbsp;|&nbsp; Mutual Funds &nbsp;|&nbsp; Wealth Advisory</small></span>
             </a>
-            <p>Real estate consultancy and AMFI-registered mutual fund distribution, with a focus on Dehradun and Uttarakhand.</p>
-            <a class="btn gold" href="contact.html" data-wa="I would like to make an enquiry.">Enquire on WhatsApp</a>
+            <p>Real estate consultancy and AMFI-registered mutual fund distribution across residential, commercial, land and plot investments.</p>
+            <a class="btn gold" href="contact.html" data-wa-community>Join WhatsApp Community</a>
           </div>
           <div>
             <h3>Explore</h3>
             <a href="properties.html">All properties</a>
-            <a href="residential.html">Residential</a>
-            <a href="commercial.html">Commercial</a>
+            <a href="residential.html">Residential Property</a>
+            <a href="commercial.html">Commercial Property</a>
+            <a href="explore-land.html">Explore Land</a>
+            <a href="explore-plots.html">Explore Plots</a>
             <a href="about.html">About us</a>
-            <a href="videos.html">Latest video</a>
           </div>
           <div>
             <h3>Discover</h3>
@@ -455,11 +688,11 @@
           <div>
             <h3>Contact</h3>
             <p>Plot No 41, VNV Workspaces, SIIDCUL IT PARK, Shahastradhara Road, Dehradun – 248013</p>
-            <p>Phone: <a href="tel:+919811913512" data-phone><span data-show="phone">+91 98119 13512</span></a></p>
-            <p>WhatsApp: <a href="https://wa.me/919811913512" data-wa="I would like to make an enquiry." target="_blank" rel="noopener"><span data-show="whatsapp">+91 98119 13512</span></a></p>
-            <p>Email: <a href="mailto:sampattimantra.vishal@gmail.com" data-email><span data-show="email">sampattimantra.vishal@gmail.com</span></a></p>
-            <p>Uttarakhand RERA: <span data-show="rera"></span></p>
-            <p>AMFI ARN: <span data-show="arn"></span></p>
+            <p>WhatsApp Community: <a href="contact.html" data-wa-community><span>Join Community</span></a></p>
+            <p>Email: <a href="mailto:sampattimantra@gmail.com" data-email><span data-show="email">sampattimantra@gmail.com</span></a></p>
+            <p>UK RERA: <span data-show="rera">UKREA12260000600</span></p>
+            <p>UP RERA: <span data-show="reraUp">UPRERAAGT24909</span></p>
+            <p>AMFI ARN: <span data-show="arn">ARN-367700</span></p>
           </div>
         </div>
         <div class="legal">
@@ -473,9 +706,9 @@
         </div>
       </div>
     </footer>
-    <a class="wa" href="https://wa.me/919811913512" data-wa="I would like to make an enquiry." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <a class="wa" href="contact.html" data-wa-community aria-label="Join WhatsApp Community">
       <span class="wa-circle"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.500-5A9 9 0 1 1 8 19.500L3 21M9 8c-1 3 3 8 7 7l.500-2-2.500-1-1 1c-1-.500-2-1.500-2.500-2.500l1-1L10 7.500z"/></svg></span>
-      <span class="wa-tag">Contact us for smart choice</span>
+      <span class="wa-tag">Join WhatsApp Community</span>
     </a>
     <div class="toast" role="status"></div>
     <dialog>

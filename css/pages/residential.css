@@ -59,3 +59,22 @@
     min-height: 520px;
   }
 }
+
+/* Region headers for project lists */
+.region-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.region-head h2 {
+  margin: 0;
+}
+
+.region-head p {
+  margin: 0;
+  color: var(--muted);
+}

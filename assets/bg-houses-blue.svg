@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="oceanGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e6ea8"/>
+      <stop offset="55%" stop-color="#074d80"/>
+      <stop offset="100%" stop-color="#04294a"/>
+    </linearGradient>
+    <filter id="bShadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feDropShadow dx="-8" dy="10" stdDeviation="14" flood-color="#02172b" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#oceanGrad)"/>
+  <!-- Cluster of crisp 3D blue & white paper-cut houses on the right, clean gradient left -->
+  <g filter="url(#bShadow)">
+    <polygon points="940,400 1030,305 1120,400 1120,760 940,760" fill="#1066a3"/>
+    <polyline points="932,408 1030,305 1128,408" fill="none" stroke="#1884cc" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#d8ecfa" stroke-width="3">
+      <line x1="985" y1="430" x2="1075" y2="430"/>
+      <line x1="985" y1="452" x2="1075" y2="452"/>
+      <line x1="985" y1="474" x2="1075" y2="474"/>
+    </g>
+
+    <polygon points="1070,450 1155,365 1240,450 1240,780 1070,780" fill="#eef4fa"/>
+    <polyline points="1062,456 1155,365 1248,456" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1128" y="472" width="54" height="44" fill="none" stroke="#1b78b8" stroke-width="4"/>
+    <line x1="1155" y1="472" x2="1155" y2="516" stroke="#1b78b8" stroke-width="3"/>
+    <line x1="1128" y1="494" x2="1182" y2="494" stroke="#1b78b8" stroke-width="3"/>
+
+    <polygon points="1225,355 1350,235 1475,355 1475,780 1225,780" fill="#136ba8"/>
+    <polyline points="1215,364 1350,235 1485,364" fill="none" stroke="#2291d8" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <polygon points="1310,410 1445,280 1580,410 1580,900 1310,900" fill="#f5f8fc"/>
+    <polyline points="1300,420 1445,280 1590,420" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1395" y="445" width="95" height="90" fill="#1476b8"/>
+    <g stroke="#ffffff" stroke-width="4">
+      <line x1="1405" y1="468" x2="1480" y2="468"/>
+      <line x1="1405" y1="490" x2="1480" y2="490"/>
+      <line x1="1405" y1="512" x2="1480" y2="512"/>
+    </g>
+
+    <polygon points="790,610 925,480 1060,610 1060,900 790,900" fill="#0d5f99"/>
+    <polyline points="780,620 925,480 1070,620" fill="none" stroke="#1c86cc" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <g stroke="#dcecf8" stroke-width="3">
+      <line x1="875" y1="640" x2="975" y2="640"/>
+      <line x1="875" y1="664" x2="975" y2="664"/>
+      <line x1="875" y1="688" x2="975" y2="688"/>
+    </g>
+
+    <polygon points="1135,660 1245,555 1355,660 1355,900 1135,900" fill="#f2f6fa"/>
+    <polyline points="1126,668 1245,555 1364,668" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="995,755 1075,675 1155,755 1155,900 995,900" fill="#ffffff"/>
+    <rect x="1045" y="795" width="60" height="105" fill="#9fb8ce"/>
+
+    <polygon points="1365,670 1485,555 1605,670 1605,900 1365,900" fill="#0b4f82"/>
+    <polyline points="1355,680 1485,555 1615,680" fill="none" stroke="#197cc2" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

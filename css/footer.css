@@ -44,7 +44,8 @@ footer {
 }
 
 .fgrid .logo small {
-  font-size: 8.2px;
+  font-size: 6.8px;
+  letter-spacing: .04em;
 }
 
 .legal {
