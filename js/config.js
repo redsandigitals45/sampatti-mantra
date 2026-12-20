@@ -2,7 +2,7 @@
 const CONFIG = {
   phone: '',
   whatsapp: '',
-  whatsappCommunity: '', // paste WhatsApp Community invite URL here once ready
+  whatsappCommunity: 'https://chat.whatsapp.com/Bn8rz9FGXajIlyeWaD77a4',
   email: 'sampattimantra@gmail.com',
   rera: 'UKREA12260000600',
   reraUp: 'UPRERAAGT24909',
