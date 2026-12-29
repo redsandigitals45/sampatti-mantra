@@ -1509,11 +1509,11 @@ footer {
 
 .about-promo h2 {
   color: #fff;
-  font: 700 clamp(2.1rem, 3.5vw, 3.1rem)/1.05 var(--sans);
+  font: 700 clamp(1.45rem, 2.35vw, 2.25rem)/1.12 var(--sans);
   text-transform: uppercase;
-  letter-spacing: 0.01em;
+  letter-spacing: 0.02em;
   text-shadow: none;
-  max-width: 12ch;
+  max-width: 100%;
   margin-inline: auto;
 }
 

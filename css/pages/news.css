@@ -65,9 +65,166 @@
   margin: 26px 0 10px;
 }
 
+.report-byline {
+  font-size: 0.94rem;
+  color: #4a5e73;
+  margin: 10px 0 0;
+}
+
 .report img {
   border-radius: 14px;
-  margin: 28px 0;
+  margin: 24px 0 28px;
+}
+
+.report h2 {
+  font-size: 1.75rem;
+  line-height: 1.25;
+  margin: 36px 0 12px;
+  color: #082747;
+}
+
+.report h3 {
+  font-size: 1.24rem;
+  line-height: 1.35;
+  margin: 24px 0 10px;
+  color: #082747;
+}
+
+.report p {
+  font-size: 1.07rem;
+  line-height: 1.7;
+}
+
+.report ul,
+.report ol {
+  font-size: 1.04rem;
+  line-height: 1.68;
+  margin: 10px 0 18px;
+  padding-left: 1.35rem;
+  display: grid;
+  gap: 8px;
+}
+
+.report-callout {
+  background: #f5f7fa;
+  border-left: 4px solid #bfa15a;
+  border-radius: 0 12px 12px 0;
+  padding: 20px 24px;
+  margin: 20px 0 28px;
+}
+
+.report-callout h2 {
+  font-size: 1.32rem;
+  margin: 0 0 8px;
+}
+
+.report-callout p:last-child {
+  margin-bottom: 0;
+}
+
+.report-note {
+  font-style: italic;
+  color: #465a6e;
+  background: #f5f7fa;
+  border-radius: 10px;
+  padding: 14px 18px;
+  font-size: 0.96rem !important;
+  margin: 20px 0 24px;
+}
+
+.report-table-wrap {
+  overflow-x: auto;
+  margin: 18px 0 24px;
+  border: 1px solid rgba(8, 39, 71, 0.12);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.report table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.96rem;
+  line-height: 1.55;
+  text-align: left;
+}
+
+.report th,
+.report td {
+  padding: 13px 16px;
+  border-bottom: 1px solid rgba(8, 39, 71, 0.09);
+  vertical-align: top;
+}
+
+.report th {
+  background: #082747;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.91rem;
+  letter-spacing: 0.02em;
+}
+
+.report tr:last-child td {
+  border-bottom: 0;
+}
+
+.report tbody tr:nth-child(even) td {
+  background: #f9fbfd;
+}
+
+.report-faq {
+  display: grid;
+  gap: 14px;
+  margin: 16px 0 28px;
+}
+
+.report-faq-item {
+  background: #f8fafc;
+  border: 1px solid rgba(8, 39, 71, 0.1);
+  border-radius: 12px;
+  padding: 18px 20px;
+}
+
+.report-faq-item h3 {
+  font-size: 1.07rem;
+  margin: 0 0 8px;
+}
+
+.report-faq-item p {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.report-sources {
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(8, 39, 71, 0.14);
+}
+
+.report-sources h2 {
+  font-size: 1.25rem;
+  margin: 0 0 12px;
+}
+
+.report-sources ul {
+  font-size: 0.94rem;
+  gap: 6px;
+}
+
+.report-sources a {
+  color: #082747;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  word-break: break-word;
+}
+
+.report-next {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(8, 39, 71, 0.12);
 }
 
 .lines .line {
@@ -82,6 +239,12 @@
   .paper-grid {
     grid-template-columns: minmax(0,1fr);
     gap: 28px;
+  }
+
+  .report th,
+  .report td {
+    padding: 10px 12px;
+    font-size: 0.9rem;
   }
 }
 

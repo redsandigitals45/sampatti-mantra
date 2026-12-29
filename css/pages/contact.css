@@ -29,6 +29,54 @@
   margin: 0;
 }
 
+.contact-social {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.contact-social .social-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.1);
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.contact-social .social-icon svg {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.contact-social .social-icon.ig {
+  color: #ff6b8b;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.9;
+}
+
+.contact-social .social-icon.fb {
+  color: #5ea3ff;
+  fill: currentColor;
+}
+
+.contact-social .social-icon.yt {
+  color: #ff0000;
+  fill: currentColor;
+}
+
+.contact-social .social-icon:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.2);
+  border-color: var(--gold2);
+}
+
 .contact-form {
   background: var(--ivory);
   padding: 168px 56px 72px;

@@ -74,6 +74,10 @@ p {
   margin: auto;
 }
 
+.brand-nowrap {
+  white-space: nowrap;
+}
+
 .section {
   padding: 92px 0;
 }
