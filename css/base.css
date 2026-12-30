@@ -21,6 +21,8 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 20px;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 body {
@@ -28,6 +30,8 @@ body {
   background: #fff;
   color: var(--ink);
   font: 17px/1.6 var(--sans);
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 img {
