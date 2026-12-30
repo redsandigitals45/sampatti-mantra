@@ -138,20 +138,31 @@
 
 @media (max-width: 640px) {
   .wa {
-    right: 22px;
-    bottom: 28px;
+    right: max(14px, env(safe-area-inset-right));
+    bottom: max(18px, env(safe-area-inset-bottom));
+    flex-direction: row-reverse;
   }
 
   .wa-circle {
-    width: 52px;
-    height: 52px;
+    position: relative;
+    z-index: 2;
+    width: 42px;
+    height: 42px;
+  }
+
+  .wa .icon {
+    width: 21px;
+    height: 21px;
   }
 
   .wa-tag {
-    margin-left: -8px;
-    margin-bottom: 20px;
-    padding: 5px 11px;
-    font-size: 12px;
+    position: relative;
+    z-index: 1;
+    margin-left: 0;
+    margin-right: -8px;
+    margin-bottom: 16px;
+    padding: 4px 10px;
+    font-size: 11px;
   }
 
   .actions {

@@ -61,6 +61,22 @@ footer {
   margin-bottom: 14px;
 }
 
+.legal .footer-credit {
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: #9cb0c3;
+}
+
+.legal .footer-credit a {
+  color: #cbd6e0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.legal .footer-credit a:hover {
+  color: var(--gold2);
+}
+
 @media (max-width: 900px) {
   .fgrid {
     grid-template-columns: 1fr 1fr;
