@@ -14,8 +14,9 @@ html.intro-open body {
   height: 100vh;
   height: 100dvh;
   z-index: 9999;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   padding: max(24px, env(safe-area-inset-top)) max(24px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(24px, env(safe-area-inset-left));
   overflow: hidden;
   touch-action: none;
@@ -75,10 +76,14 @@ html.intro-open body {
   z-index: 2;
   width: 100%;
   max-width: 100%;
+  margin: auto;
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
+  text-align: center;
   gap: 20px;
+  transform-origin: center center;
   animation: intro-settle 4.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
   transition: opacity 0.4s ease, transform 0.5s ease, filter 0.4s ease;
 }
@@ -93,6 +98,9 @@ html.intro-open body {
 
 .intro-glow {
   position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
   width: 340px;
   height: 340px;
   border-radius: 50%;
@@ -106,10 +114,14 @@ html.intro-open body {
   position: relative;
   display: grid;
   place-items: center;
+  margin-inline: auto;
 }
 
 .intro-ring {
   position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
   width: 170px;
   height: 170px;
   border-radius: 50%;
@@ -191,10 +203,12 @@ html.intro-open body {
 
 .intro-wordwrap {
   width: 100%;
-  max-width: min(460px, 100%);
+  max-width: 100%;
+  margin-inline: auto;
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   gap: 12px;
 }
 
@@ -236,6 +250,8 @@ html.intro-open body {
 .intro-tag {
   display: flex;
   align-items: center;
+  justify-content: center;
+  margin-inline: auto;
   gap: 12px;
   color: #dbe5ee;
   opacity: 0;
@@ -245,6 +261,7 @@ html.intro-open body {
 .intro-tag small {
   font-size: clamp(9.5px, 1.5vw, 11.5px);
   letter-spacing: 0.5em;
+  padding-left: 0.16em;
   text-transform: uppercase;
   white-space: nowrap;
   font-weight: 500;
@@ -315,12 +332,19 @@ html.intro-open body {
 }
 
 @keyframes intro-track-mobile {
-  to { letter-spacing: 0.08em; }
+  to { letter-spacing: 0.05em; }
 }
 
 @keyframes intro-settle {
-  0% { transform: scale(1); }
-  100% { transform: scale(0.94); }
+  0%, 40% { transform: translateY(42px) scale(1.04); }
+  72% { transform: translateY(0) scale(1); }
+  100% { transform: translateY(0) scale(0.95); }
+}
+
+@keyframes intro-settle-mobile {
+  0%, 40% { transform: translateY(32px) scale(1.03); }
+  72% { transform: translateY(0) scale(1); }
+  100% { transform: translateY(0) scale(0.95); }
 }
 
 .intro-skip {
@@ -345,7 +369,7 @@ html.intro-open body {
 
 @media (max-width: 640px) {
   .intro-splash {
-    padding: max(20px, env(safe-area-inset-top)) max(18px, env(safe-area-inset-right)) max(84px, calc(env(safe-area-inset-bottom) + 64px)) max(18px, env(safe-area-inset-left));
+    padding: max(20px, env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
   }
 
   .intro-grid {
@@ -356,6 +380,7 @@ html.intro-open body {
 
   .intro-stage {
     gap: 16px;
+    animation-name: intro-settle-mobile;
   }
 
   .intro-glow {
@@ -370,46 +395,53 @@ html.intro-open body {
 
   .intro-mark {
     width: min(124px, 34vw);
+    margin-inline: auto;
   }
 
   .intro-wordwrap {
     gap: 10px;
-    padding: 0 4px;
+    padding: 0;
+    margin-inline: auto;
   }
 
   .intro-rule {
     width: min(280px, 74vw);
+    margin-inline: auto;
   }
 
   .intro-wordmark {
     width: min(286px, 78vw);
+    margin-inline: auto;
   }
 
   .intro-tag {
-    gap: 8px;
+    gap: 7px;
+    width: 100%;
     max-width: 100%;
     justify-content: center;
+    margin-inline: auto;
   }
 
   .intro-tag small {
-    font-size: clamp(8.5px, 2.35vw, 10.5px);
-    letter-spacing: 0.22em;
-    white-space: normal;
+    font-size: clamp(7.5px, 2.15vw, 10px);
+    letter-spacing: 0.12em;
+    padding-left: 0.05em;
+    white-space: nowrap;
     text-align: center;
-    line-height: 1.45;
+    line-height: 1.4;
     animation-name: intro-track-mobile;
   }
 
   .intro-tag span {
-    width: 16px;
-    flex: 0 0 16px;
+    width: 12px;
+    flex: 0 0 12px;
   }
 
   .intro-skip {
     right: auto;
     left: 50%;
     transform: translateX(-50%);
-    bottom: max(22px, env(safe-area-inset-bottom));
+    bottom: max(20px, env(safe-area-inset-bottom));
     min-height: 40px;
     padding: 8px 22px;
     font-size: 13.5px;
