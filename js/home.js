@@ -10,6 +10,7 @@ if (introSplash) {
     if (closed) return;
     closed = true;
     clearTimeout(closeTimer);
+    document.documentElement.classList.remove('intro-open');
     introSplash.classList.add('is-hiding');
     setTimeout(() => introSplash.remove(), 1300);
   }
@@ -17,6 +18,7 @@ if (introSplash) {
   if (reducedMotion) {
     closeIntro();
   } else {
+    document.documentElement.classList.add('intro-open');
     closeTimer = setTimeout(closeIntro, 4300);
     if (skipBtn) skipBtn.onclick = closeIntro;
   }
